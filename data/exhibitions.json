@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:44:27.530Z",
+ "updated": "2026-12-02T07:05:05.097Z",
  "museums": {
   "met": "The Met",
   "moma": "MoMA",
@@ -11,14 +11,14 @@
  "status": {
   "met": {
    "ok": true,
-   "count": 35,
+   "count": 51,
    "via": "ai service",
    "directError": "HTTP 429 from https://www.metmuseum.org/exhibitions"
   },
   "moma": {
    "ok": false,
    "count": 2,
-   "error": "no exhibitions found (the page may have changed)"
+   "error": "page fetch through the AI service failed (url_not_in_prior_context) [direct attempt: HTTP 403 from https://www.moma.org/calendar/exhibitions]"
   },
   "gug": {
    "ok": true,
@@ -32,7 +32,7 @@
   },
   "frick": {
    "ok": true,
-   "count": 4,
+   "count": 5,
    "via": "ai service",
    "directError": "HTTP 418 from https://www.frick.org/exhibitions"
   },
@@ -43,6 +43,22 @@
   }
  },
  "items": [
+  {
+   "museum": "frick",
+   "venue": "The Frick",
+   "title": "Imagined Lives: Alison Watt at the Frick",
+   "start": "2027-04-28",
+   "end": "2027-08-02",
+   "note": null,
+   "url": "https://www.frick.org/exhibitions/watt",
+   "hook": "Feeling the pull of intimate realism? Alison Watt's still lifes dialogue with Van Dyck in her first U.S. museum solo.",
+   "moods": [
+    "quiet",
+    "deep",
+    "guests"
+   ],
+   "image": "https://www.frick.org/sites/default/files/styles/responsive_300w/public/images/2026/10/2027_watt_alison_bio_2000_web_1.jpg.webp?itok=uxKH44AH"
+  },
   {
    "museum": "frick",
    "venue": "The Frick",
@@ -77,7 +93,7 @@
    "venue": "The Frick",
    "title": "Siena: The Art of Bronze, 1450–1500",
    "start": "2026-10-15",
-   "end": "2027-01-18",
+   "end": "2027-01-17",
    "note": null,
    "url": "https://www.frick.org/exhibitions/siena",
    "hook": "Want to impress your partner with something deep? Renaissance Italy and the glow of old bronze.",
@@ -122,7 +138,7 @@
   {
    "museum": "gug",
    "venue": "Guggenheim",
-   "title": "Taryn Simon | Father Country I Do Love You",
+   "title": "Taryn Simon: Father Country I Do Love You",
    "start": "2026-09-18",
    "end": "2027-03-14",
    "note": null,
@@ -140,7 +156,7 @@
    "title": "A King's Carpet: Louis XIV and the Savonnerie",
    "start": "2026-11-29",
    "end": "2028-03-05",
-   "note": "Through March 5, 2028",
+   "note": null,
    "url": "https://www.metmuseum.org/exhibitions/a-kings-carpet-louis-xiv-and-the-savonnerie",
    "hook": "If you like rugs so fancy you'd be afraid to walk on them, you'll love this.",
    "moods": [
@@ -169,7 +185,7 @@
    "title": "A Long Shadow: Postwar Japan Through the Lens",
    "start": "2026-11-29",
    "end": "2027-05-02",
-   "note": "Through May 2, 2027",
+   "note": null,
    "url": "https://www.metmuseum.org/exhibitions/a-long-shadow-postwar-japan-through-the-lens",
    "hook": "Feeling the weight of history? Photographers captured Japan's struggle toward light.",
    "moods": [
@@ -200,7 +216,7 @@
    "title": "Afterlives: Contemporary Art in the Byzantine Crypt",
    "start": "2026-11-29",
    "end": "2027-01-10",
-   "note": "Through January 10, 2027",
+   "note": null,
    "url": "https://www.metmuseum.org/exhibitions/afterlives-contemporary-art-in-the-byzantine-crypt",
    "hook": "Want to impress your partner with something deep? New art hiding in an old crypt.",
    "moods": [
@@ -211,9 +227,73 @@
   {
    "museum": "met",
    "venue": "The Met",
+   "title": "Art of Native America: The Charles and Valerie Diker Collection",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.metmuseum.org/exhibitions/art-of-native-america-diker-collection",
+   "hook": "Want to honor indigenous artistry and cultural heritage? Transformative works speak of deep connections to land.",
+   "moods": [
+    "deep",
+    "guests",
+    "quiet"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/cc7db4562568666d922df90241ecb24c726eb1e4-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
+   "museum": "met",
+   "venue": "The Met",
+   "title": "Arts of Africa",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.metmuseum.org/exhibitions/arts-of-africa",
+   "hook": "Want to explore masks, sculpture, and textiles across a continent? Discover African mastery and meaning.",
+   "moods": [
+    "deep",
+    "guests",
+    "quiet"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/fc460c2783c573bd0904b742d433178a4cc8856d-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
+   "museum": "met",
+   "venue": "The Met",
+   "title": "Arts of Oceania",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.metmuseum.org/exhibitions/arts-of-oceania",
+   "hook": "Want to discover ancestral presence and spiritual power? Towering poles command a luminous white space.",
+   "moods": [
+    "deep",
+    "guests",
+    "quiet"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/bd19c9299e817c2ffff4e6c01e21cf4e8684a302-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
+   "museum": "met",
+   "venue": "The Met",
+   "title": "Arts of the Ancient Americas",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.metmuseum.org/exhibitions/arts-of-the-ancient-americas",
+   "hook": "If you appreciate pre-Columbian cultures, stone sculptures and sacred objects reveal lost civilizations.",
+   "moods": [
+    "deep",
+    "guests",
+    "quiet"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/8085b5b608bffc5be90cd079c676c53790c91762-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
+   "museum": "met",
+   "venue": "The Met",
    "title": "Baseball Cards from the Collection of Jefferson R. Burdick",
    "start": "2027-01-07",
-   "end": "2027-05-15",
+   "end": "2027-05-31",
    "note": "Reopens–Spring 2027",
    "url": "https://www.metmuseum.org/exhibitions/baseball-cards-from-the-collection-of-jefferson-r-burdick-2025",
    "hook": "Bringing a baseball-loving friend or family member? Vintage cards capture the wit and charisma of American pastime heroes.",
@@ -225,10 +305,26 @@
   {
    "museum": "met",
    "venue": "The Met",
+   "title": "Before Yesterday We Could Fly: An Afrofuturist Period Room",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.metmuseum.org/exhibitions/afrofuturist-period-room",
+   "hook": "Need bold imagination and joyful vision? Vibrant portraits and red foliage imagine limitless futures.",
+   "moods": [
+    "fun",
+    "guests",
+    "deep"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/eb835a48b4ccc4587344f0703a2972142761d95b-5121x2880.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
+   "museum": "met",
+   "venue": "The Met",
    "title": "Celebrating the Year of the Horse",
    "start": "2026-11-29",
    "end": "2027-01-26",
-   "note": "Through January 26, 2027",
+   "note": null,
    "url": "https://www.metmuseum.org/exhibitions/celebrating-the-year-of-the-horse",
    "hook": "Bringing a horse-crazy kid? Horses in every size and century.",
    "moods": [
@@ -242,7 +338,7 @@
    "title": "Chasing Clouds",
    "start": "2026-11-29",
    "end": "2027-02-28",
-   "note": "Through February 28, 2027",
+   "note": null,
    "url": "https://www.metmuseum.org/exhibitions/chasing-clouds",
    "hook": "Feeling melancholy? Spend an hour looking at nothing but sky.",
    "moods": [
@@ -258,7 +354,7 @@
    "title": "Christmas Tree and Neapolitan Baroque Crèche",
    "start": "2026-11-29",
    "end": "2027-01-06",
-   "note": "Through January 6, 2027",
+   "note": null,
    "url": "https://www.metmuseum.org/exhibitions/christmas-tree-and-neapolitan-baroque-creche-2026",
    "hook": "Feeling festive? Experience holiday magic through towering trees and intricate nativity scenes.",
    "moods": [
@@ -274,7 +370,7 @@
    "title": "City of Memory: Nanjing in the Seventeenth Century",
    "start": "2026-11-29",
    "end": "2027-01-03",
-   "note": "Through January 3, 2027",
+   "note": null,
    "url": "https://www.metmuseum.org/exhibitions/city-of-memory-nanjing-in-the-17th-century",
    "hook": "Feeling melancholy? Lose yourself in misty mountains painted in ink.",
    "moods": [
@@ -289,7 +385,7 @@
    "title": "Costume Art",
    "start": "2026-11-29",
    "end": "2027-01-10",
-   "note": "Through January 10, 2027",
+   "note": null,
    "url": "https://www.metmuseum.org/exhibitions/costume-art",
    "hook": "If you like people-watching purely for the outfits, you'll love this.",
    "moods": [
@@ -304,7 +400,7 @@
    "title": "Cottage Industry: The Val-Kill Furniture Shop",
    "start": "2026-11-29",
    "end": "2027-05-09",
-   "note": "Through May 9, 2027",
+   "note": null,
    "url": "https://www.metmuseum.org/exhibitions/cottage-industry-the-val-kill-furniture-shop",
    "hook": "If you like handmade furniture and Eleanor Roosevelt's side projects, you'll love this.",
    "moods": [
@@ -316,10 +412,26 @@
   {
    "museum": "met",
    "venue": "The Met",
+   "title": "Cycladic Art",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.metmuseum.org/exhibitions/cycladic-art",
+   "hook": "Curious about ancient beauty? Marble figures from the Cyclades speak a language older than words.",
+   "moods": [
+    "deep",
+    "quiet",
+    "guests"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/4236b335571cf73d4d3e70ee11239b06b504b71d-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
+   "museum": "met",
+   "venue": "The Met",
    "title": "David Hartt: Peripheries",
    "start": "2026-11-29",
    "end": "2027-02-07",
-   "note": "Through February 7, 2027",
+   "note": null,
    "url": "https://www.metmuseum.org/exhibitions/david-hartt-peripheries",
    "hook": "If you like the quiet edge of town where nothing and everything happens, you'll love this.",
    "moods": [
@@ -334,7 +446,7 @@
    "title": "Decorative Arts in China, 1000 to the Present",
    "start": "2026-07-25",
    "end": null,
-   "note": "July 25, 2026–Ongoing",
+   "note": "Ongoing",
    "url": "https://www.metmuseum.org/exhibitions/decorative-arts-in-china-1000-to-the-present",
    "hook": "If you're enchanted by functional beauty, discover how Chinese artisans elevated daily objects to fine art.",
    "moods": [
@@ -347,10 +459,26 @@
   {
    "museum": "met",
    "venue": "The Met",
+   "title": "Defensive Display: Shields from The Met Collection",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.metmuseum.org/exhibitions/defensive-display-shields-from-the-met-collection",
+   "hook": "If you love medieval craftsmanship and heraldic beauty, ornate shields gleam with gold and history.",
+   "moods": [
+    "guests",
+    "deep",
+    "quiet"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/f899defe4207ddc1156694b63af1181963b7dfc2-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
+   "museum": "met",
+   "venue": "The Met",
    "title": "Designing the Gilded Age: Drawings from the Studios of Louis C. Tiffany",
    "start": "2026-11-29",
    "end": "2027-02-07",
-   "note": "Through February 7, 2027",
+   "note": null,
    "url": "https://www.metmuseum.org/exhibitions/designing-the-gilded-age-drawings-from-the-studios-of-louis-c-tiffany",
    "hook": "If you like stained-glass lamps and Gilded Age mansions, you'll love this.",
    "moods": [
@@ -365,7 +493,7 @@
    "title": "Ecologies of Painting",
    "start": "2026-11-29",
    "end": "2027-01-17",
-   "note": "Through January 17, 2027",
+   "note": null,
    "url": "https://www.metmuseum.org/exhibitions/ecologies-of-painting",
    "hook": "If you like landscapes where the trees and mountains are the real stars, you'll love this.",
    "moods": [
@@ -392,6 +520,22 @@
   {
    "museum": "met",
    "venue": "The Met",
+   "title": "Fabergé from the Matilda Geddings Gray Foundation Collection",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.metmuseum.org/exhibitions/faberge",
+   "hook": "Want to marvel at imperial eggs and jeweled treasures? Fabergé's magic sparkles in precious metals.",
+   "moods": [
+    "guests",
+    "fun",
+    "quiet"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/3ca7e9b85d298dbaeddaa86bea763504eb8a45ec-1920x1080.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
+   "museum": "met",
+   "venue": "The Met",
    "title": "Felix Gonzalez-Torres: The Spaces Between",
    "start": "2027-06-10",
    "end": "2027-10-18",
@@ -411,7 +555,7 @@
    "title": "Flip Sides: Seeing Korean Art Anew",
    "start": "2026-11-29",
    "end": "2027-05-31",
-   "note": "Through May 31, 2027",
+   "note": null,
    "url": "https://www.metmuseum.org/exhibitions/flip-sides-seeing-korean-art-anew",
    "hook": "If you've ever snuck around a sculpture to see what's on the back, this one's for you.",
    "moods": [
@@ -440,7 +584,7 @@
    "title": "Household Gods: Hindu Devotional Prints, 1860–1930",
    "start": "2026-11-29",
    "end": "2027-06-27",
-   "note": "Through June 27, 2027",
+   "note": null,
    "url": "https://www.metmuseum.org/exhibitions/household-gods-hindu-devotional-prints-1860-1930",
    "hook": "Need a jolt? These prints have the color turned all the way up.",
    "moods": [
@@ -454,7 +598,7 @@
    "title": "Krasner and Pollock: Past Continuous",
    "start": "2026-11-29",
    "end": "2027-01-31",
-   "note": "Through January 31, 2027",
+   "note": null,
    "url": "https://www.metmuseum.org/exhibitions/krasner-and-pollock-past-continuous",
    "hook": "Want to impress your partner with something deep? Two painters, one marriage and a lot of splattered paint.",
    "moods": [
@@ -467,10 +611,42 @@
   {
    "museum": "met",
    "venue": "The Met",
+   "title": "Layered Narratives: The Northern Renaissance Gallery",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.metmuseum.org/exhibitions/layered-narratives-the-northern-renaissance-gallery",
+   "hook": "If you love gilded fantasy and medieval imagination, a enchanted stag carries stories in every detail.",
+   "moods": [
+    "deep",
+    "guests",
+    "quiet"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/5a05bf7c13b551b9e04394849ec345fa3862aa20-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
+   "museum": "met",
+   "venue": "The Met",
+   "title": "Look Again: European Paintings 1300–1800",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.metmuseum.org/exhibitions/look-again-european-paintings-1300-1800",
+   "hook": "Want fresh eyes on masterpieces? See paintings reimagined through creative viewing and new perspectives.",
+   "moods": [
+    "deep",
+    "guests",
+    "quiet"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/9d51408cacf6affc8fe1b1fc60a2796d766fdb77-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
+   "museum": "met",
+   "venue": "The Met",
    "title": "Marketing the Gilded Age: Advertising Publications from the Studios of Louis C. Tiffany",
    "start": "2026-11-29",
    "end": "2027-02-16",
-   "note": "Through February 16, 2027",
+   "note": null,
    "url": "https://www.metmuseum.org/exhibitions/marketing-the-gilded-age-advertising-publications-from-the-studios-of-louis-c-tiffany",
    "hook": "Want to see how beauty sold dreams? Tiffany's advertising reveals a gilded age's glamorous vision.",
    "moods": [
@@ -482,10 +658,26 @@
   {
    "museum": "met",
    "venue": "The Met",
+   "title": "Michael Lin: Pentachrome",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.metmuseum.org/exhibitions/michael-lin-pentachrome",
+   "hook": "Want to wander through botanical walls? Floral patterns in green and cream create a living garden.",
+   "moods": [
+    "quiet",
+    "fun",
+    "guests"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/5794d4bb2885d23bcc592b5d4c5cc69c46572dac-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
+   "museum": "met",
+   "venue": "The Met",
    "title": "Orientalism: Between Fact and Fantasy",
    "start": "2026-11-29",
    "end": "2027-02-28",
-   "note": "Through February 28, 2027",
+   "note": null,
    "url": "https://www.metmuseum.org/exhibitions/orientalism-between-fact-and-fantasy",
    "hook": "In the mood to question a good story? These are travel tales that got better with every retelling.",
    "moods": [
@@ -515,7 +707,7 @@
    "title": "Rediscovering Della Robbia at The Met",
    "start": "2026-11-29",
    "end": "2028-01-17",
-   "note": "Through January 17, 2028",
+   "note": null,
    "url": "https://www.metmuseum.org/exhibitions/rediscovering-della-robbia-at-the-met",
    "hook": "If you like glossy blue-and-white ceramics that have stayed bright for 500 years, you'll love this.",
    "moods": [
@@ -543,10 +735,26 @@
   {
    "museum": "met",
    "venue": "The Met",
+   "title": "Renaissance Masterpieces of Judaica: The Mishneh Torah and The Rothschild Mahzor",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.metmuseum.org/exhibitions/renaissance-masterpieces",
+   "hook": "If you love illuminated manuscripts and sacred texts, golden pages celebrate faith and artistry together.",
+   "moods": [
+    "deep",
+    "quiet",
+    "guests"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/0962c69139feffd21a6d63e41b84caa12d7674f6-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
+   "museum": "met",
+   "venue": "The Met",
    "title": "Tapa: Art of the Gift in Polynesia",
    "start": "2026-11-29",
    "end": "2027-12-12",
-   "note": "Through December 12, 2027",
+   "note": null,
    "url": "https://www.metmuseum.org/exhibitions/tapa-art-of-the-gift-in-polynesia",
    "hook": "If you love textiles as acts of love and ceremony, these hand-beaten cloths sing with meaning.",
    "moods": [
@@ -562,7 +770,7 @@
    "title": "The American Guitar: A Twentieth-Century Icon",
    "start": "2027-03-21",
    "end": null,
-   "note": "March 21, 2027-Ongoing",
+   "note": null,
    "url": "https://www.metmuseum.org/exhibitions/the-american-guitar-a-twentieth-century-icon",
    "hook": "If you like a guitar solo that goes on a little too long, you'll love this.",
    "moods": [
@@ -571,6 +779,54 @@
     "kids"
    ],
    "image": "https://cdn.sanity.io/images/cctd4ker/production/247336cef9dfd60723f3e125e3afaaf46c75c025-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
+   "museum": "met",
+   "venue": "The Met",
+   "title": "The American Wing at 100",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.metmuseum.org/exhibitions/the-american-wing-at-100",
+   "hook": "Want to understand America through art? A golden archer celebrates a century of collecting and culture.",
+   "moods": [
+    "guests",
+    "deep",
+    "quiet"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/a8cd0feb5aebb6e8231a8299b2f3adfbc64283f2-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
+   "museum": "met",
+   "venue": "The Met",
+   "title": "The British Galleries",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.metmuseum.org/exhibitions/british-galleries",
+   "hook": "If you love British history and decorative splendor, centuries of design parade through elegant galleries.",
+   "moods": [
+    "guests",
+    "deep",
+    "quiet"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/9f47f6bed39c7b0c140ee3f3da424333225a7759-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
+   "museum": "met",
+   "venue": "The Met",
+   "title": "The Calculated Curve: Eighteenth-Century American Furniture",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.metmuseum.org/exhibitions/the-calculated-curve-eighteenth-century-american-furniture",
+   "hook": "If you appreciate proportion and practical elegance, wooden chairs and dressers prove form and function dance.",
+   "moods": [
+    "quiet",
+    "deep",
+    "guests"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/a82313025bd634c0d45b155eaedb5f7916f29f75-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
   },
   {
    "museum": "met",
@@ -609,7 +865,7 @@
    "title": "The Genesis Facade Commission: Liu Wei, Speculation",
    "start": "2026-11-29",
    "end": "2027-06-08",
-   "note": "Through June 8, 2027",
+   "note": null,
    "url": "https://www.metmuseum.org/exhibitions/the-genesis-facade-commission-liu-wei",
    "hook": "Short on time? This is art you can see before you even buy a ticket.",
    "moods": [
@@ -638,7 +894,7 @@
    "title": "The Infinite Artistry of Japanese Ceramics",
    "start": "2026-11-29",
    "end": "2027-08-08",
-   "note": "Through August 8, 2027",
+   "note": null,
    "url": "https://www.metmuseum.org/exhibitions/the-infinite-artistry-of-japanese-ceramics",
    "hook": "Want a quiet date? Tea bowls so perfect you'd never dare drink from them.",
    "moods": [
@@ -653,13 +909,29 @@
    "title": "There Are No Words: Si Lewen's Parade",
    "start": "2026-11-29",
    "end": "2027-01-05",
-   "note": "Through January 5, 2027",
+   "note": null,
    "url": "https://www.metmuseum.org/exhibitions/there-are-no-words-si-lewens-parade",
    "hook": "Feeling melancholy? Here's a story told without a single word.",
    "moods": [
     "blue"
    ],
    "image": "https://cdn.sanity.io/images/cctd4ker/production/abf4e5ddf505febcc7fb7ab2a93127ce62d64adb-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
+   "museum": "met",
+   "venue": "The Met",
+   "title": "Wedding Attire: Three Cultures, One Celebration",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.metmuseum.org/exhibitions/wedding-attire-three-cultures-one-celebration",
+   "hook": "Bringing curiosity about global traditions? Embroidered robes celebrate love across three cultures.",
+   "moods": [
+    "guests",
+    "fun",
+    "quiet"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/0f2e187345d1c9637e4acb53371ace7d662813f8-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
   },
   {
    "museum": "moma",
