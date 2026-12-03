@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:05:05.097Z",
+ "updated": "2026-12-03T11:46:35.546Z",
  "museums": {
   "met": "The Met",
   "moma": "MoMA",
@@ -18,7 +18,7 @@
   "moma": {
    "ok": false,
    "count": 2,
-   "error": "page fetch through the AI service failed (url_not_in_prior_context) [direct attempt: HTTP 403 from https://www.moma.org/calendar/exhibitions]"
+   "error": "no exhibitions found (the page may have changed)"
   },
   "gug": {
    "ok": true,
@@ -138,7 +138,7 @@
   {
    "museum": "gug",
    "venue": "Guggenheim",
-   "title": "Taryn Simon: Father Country I Do Love You",
+   "title": "Taryn Simon | Father Country I Do Love You",
    "start": "2026-09-18",
    "end": "2027-03-14",
    "note": null,
