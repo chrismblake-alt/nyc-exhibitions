@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T11:46:35.546Z",
+ "updated": "2026-12-04T18:10:19.255Z",
  "museums": {
   "met": "The Met",
   "moma": "MoMA",
@@ -11,14 +11,14 @@
  "status": {
   "met": {
    "ok": true,
-   "count": 51,
+   "count": 36,
    "via": "ai service",
    "directError": "HTTP 429 from https://www.metmuseum.org/exhibitions"
   },
   "moma": {
    "ok": false,
    "count": 2,
-   "error": "no exhibitions found (the page may have changed)"
+   "error": "page fetch through the AI service failed (url_not_in_prior_context) [direct attempt: HTTP 403 from https://www.moma.org/calendar/exhibitions]"
   },
   "gug": {
    "ok": true,
@@ -138,7 +138,7 @@
   {
    "museum": "gug",
    "venue": "Guggenheim",
-   "title": "Taryn Simon | Father Country I Do Love You",
+   "title": "Taryn Simon: Father Country I Do Love You",
    "start": "2026-09-18",
    "end": "2027-03-14",
    "note": null,
@@ -227,70 +227,6 @@
   {
    "museum": "met",
    "venue": "The Met",
-   "title": "Art of Native America: The Charles and Valerie Diker Collection",
-   "start": null,
-   "end": null,
-   "note": "Ongoing",
-   "url": "https://www.metmuseum.org/exhibitions/art-of-native-america-diker-collection",
-   "hook": "Want to honor indigenous artistry and cultural heritage? Transformative works speak of deep connections to land.",
-   "moods": [
-    "deep",
-    "guests",
-    "quiet"
-   ],
-   "image": "https://cdn.sanity.io/images/cctd4ker/production/cc7db4562568666d922df90241ecb24c726eb1e4-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
-  },
-  {
-   "museum": "met",
-   "venue": "The Met",
-   "title": "Arts of Africa",
-   "start": null,
-   "end": null,
-   "note": "Ongoing",
-   "url": "https://www.metmuseum.org/exhibitions/arts-of-africa",
-   "hook": "Want to explore masks, sculpture, and textiles across a continent? Discover African mastery and meaning.",
-   "moods": [
-    "deep",
-    "guests",
-    "quiet"
-   ],
-   "image": "https://cdn.sanity.io/images/cctd4ker/production/fc460c2783c573bd0904b742d433178a4cc8856d-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
-  },
-  {
-   "museum": "met",
-   "venue": "The Met",
-   "title": "Arts of Oceania",
-   "start": null,
-   "end": null,
-   "note": "Ongoing",
-   "url": "https://www.metmuseum.org/exhibitions/arts-of-oceania",
-   "hook": "Want to discover ancestral presence and spiritual power? Towering poles command a luminous white space.",
-   "moods": [
-    "deep",
-    "guests",
-    "quiet"
-   ],
-   "image": "https://cdn.sanity.io/images/cctd4ker/production/bd19c9299e817c2ffff4e6c01e21cf4e8684a302-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
-  },
-  {
-   "museum": "met",
-   "venue": "The Met",
-   "title": "Arts of the Ancient Americas",
-   "start": null,
-   "end": null,
-   "note": "Ongoing",
-   "url": "https://www.metmuseum.org/exhibitions/arts-of-the-ancient-americas",
-   "hook": "If you appreciate pre-Columbian cultures, stone sculptures and sacred objects reveal lost civilizations.",
-   "moods": [
-    "deep",
-    "guests",
-    "quiet"
-   ],
-   "image": "https://cdn.sanity.io/images/cctd4ker/production/8085b5b608bffc5be90cd079c676c53790c91762-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
-  },
-  {
-   "museum": "met",
-   "venue": "The Met",
    "title": "Baseball Cards from the Collection of Jefferson R. Burdick",
    "start": "2027-01-07",
    "end": "2027-05-31",
@@ -301,22 +237,6 @@
     "fun"
    ],
    "image": "https://cdn.sanity.io/images/cctd4ker/production/045caefaeb38ff7e5e7f7ace1c8196b0753a7901-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
-  },
-  {
-   "museum": "met",
-   "venue": "The Met",
-   "title": "Before Yesterday We Could Fly: An Afrofuturist Period Room",
-   "start": null,
-   "end": null,
-   "note": "Ongoing",
-   "url": "https://www.metmuseum.org/exhibitions/afrofuturist-period-room",
-   "hook": "Need bold imagination and joyful vision? Vibrant portraits and red foliage imagine limitless futures.",
-   "moods": [
-    "fun",
-    "guests",
-    "deep"
-   ],
-   "image": "https://cdn.sanity.io/images/cctd4ker/production/eb835a48b4ccc4587344f0703a2972142761d95b-5121x2880.jpg?w=640&q=70&fit=clip&auto=format"
   },
   {
    "museum": "met",
@@ -412,22 +332,6 @@
   {
    "museum": "met",
    "venue": "The Met",
-   "title": "Cycladic Art",
-   "start": null,
-   "end": null,
-   "note": "Ongoing",
-   "url": "https://www.metmuseum.org/exhibitions/cycladic-art",
-   "hook": "Curious about ancient beauty? Marble figures from the Cyclades speak a language older than words.",
-   "moods": [
-    "deep",
-    "quiet",
-    "guests"
-   ],
-   "image": "https://cdn.sanity.io/images/cctd4ker/production/4236b335571cf73d4d3e70ee11239b06b504b71d-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
-  },
-  {
-   "museum": "met",
-   "venue": "The Met",
    "title": "David Hartt: Peripheries",
    "start": "2026-11-29",
    "end": "2027-02-07",
@@ -459,22 +363,6 @@
   {
    "museum": "met",
    "venue": "The Met",
-   "title": "Defensive Display: Shields from The Met Collection",
-   "start": null,
-   "end": null,
-   "note": "Ongoing",
-   "url": "https://www.metmuseum.org/exhibitions/defensive-display-shields-from-the-met-collection",
-   "hook": "If you love medieval craftsmanship and heraldic beauty, ornate shields gleam with gold and history.",
-   "moods": [
-    "guests",
-    "deep",
-    "quiet"
-   ],
-   "image": "https://cdn.sanity.io/images/cctd4ker/production/f899defe4207ddc1156694b63af1181963b7dfc2-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
-  },
-  {
-   "museum": "met",
-   "venue": "The Met",
    "title": "Designing the Gilded Age: Drawings from the Studios of Louis C. Tiffany",
    "start": "2026-11-29",
    "end": "2027-02-07",
@@ -492,7 +380,7 @@
    "venue": "The Met",
    "title": "Ecologies of Painting",
    "start": "2026-11-29",
-   "end": "2027-01-17",
+   "end": "2027-01-18",
    "note": null,
    "url": "https://www.metmuseum.org/exhibitions/ecologies-of-painting",
    "hook": "If you like landscapes where the trees and mountains are the real stars, you'll love this.",
@@ -516,22 +404,6 @@
     "deep"
    ],
    "image": "https://cdn.sanity.io/images/cctd4ker/production/ec4cb450b46334605bf6ceefdd609bb7b2b0b6ac-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
-  },
-  {
-   "museum": "met",
-   "venue": "The Met",
-   "title": "Fabergé from the Matilda Geddings Gray Foundation Collection",
-   "start": null,
-   "end": null,
-   "note": "Ongoing",
-   "url": "https://www.metmuseum.org/exhibitions/faberge",
-   "hook": "Want to marvel at imperial eggs and jeweled treasures? Fabergé's magic sparkles in precious metals.",
-   "moods": [
-    "guests",
-    "fun",
-    "quiet"
-   ],
-   "image": "https://cdn.sanity.io/images/cctd4ker/production/3ca7e9b85d298dbaeddaa86bea763504eb8a45ec-1920x1080.jpg?w=640&q=70&fit=clip&auto=format"
   },
   {
    "museum": "met",
@@ -611,38 +483,6 @@
   {
    "museum": "met",
    "venue": "The Met",
-   "title": "Layered Narratives: The Northern Renaissance Gallery",
-   "start": null,
-   "end": null,
-   "note": "Ongoing",
-   "url": "https://www.metmuseum.org/exhibitions/layered-narratives-the-northern-renaissance-gallery",
-   "hook": "If you love gilded fantasy and medieval imagination, a enchanted stag carries stories in every detail.",
-   "moods": [
-    "deep",
-    "guests",
-    "quiet"
-   ],
-   "image": "https://cdn.sanity.io/images/cctd4ker/production/5a05bf7c13b551b9e04394849ec345fa3862aa20-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
-  },
-  {
-   "museum": "met",
-   "venue": "The Met",
-   "title": "Look Again: European Paintings 1300–1800",
-   "start": null,
-   "end": null,
-   "note": "Ongoing",
-   "url": "https://www.metmuseum.org/exhibitions/look-again-european-paintings-1300-1800",
-   "hook": "Want fresh eyes on masterpieces? See paintings reimagined through creative viewing and new perspectives.",
-   "moods": [
-    "deep",
-    "guests",
-    "quiet"
-   ],
-   "image": "https://cdn.sanity.io/images/cctd4ker/production/9d51408cacf6affc8fe1b1fc60a2796d766fdb77-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
-  },
-  {
-   "museum": "met",
-   "venue": "The Met",
    "title": "Marketing the Gilded Age: Advertising Publications from the Studios of Louis C. Tiffany",
    "start": "2026-11-29",
    "end": "2027-02-16",
@@ -654,22 +494,6 @@
     "guests"
    ],
    "image": "https://cdn.sanity.io/images/cctd4ker/production/98473f0820a45b8d566aeedd8ec099e4f4484d83-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
-  },
-  {
-   "museum": "met",
-   "venue": "The Met",
-   "title": "Michael Lin: Pentachrome",
-   "start": null,
-   "end": null,
-   "note": "Ongoing",
-   "url": "https://www.metmuseum.org/exhibitions/michael-lin-pentachrome",
-   "hook": "Want to wander through botanical walls? Floral patterns in green and cream create a living garden.",
-   "moods": [
-    "quiet",
-    "fun",
-    "guests"
-   ],
-   "image": "https://cdn.sanity.io/images/cctd4ker/production/5794d4bb2885d23bcc592b5d4c5cc69c46572dac-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
   },
   {
    "museum": "met",
@@ -735,18 +559,17 @@
   {
    "museum": "met",
    "venue": "The Met",
-   "title": "Renaissance Masterpieces of Judaica: The Mishneh Torah and The Rothschild Mahzor",
-   "start": null,
-   "end": null,
-   "note": "Ongoing",
-   "url": "https://www.metmuseum.org/exhibitions/renaissance-masterpieces",
-   "hook": "If you love illuminated manuscripts and sacred texts, golden pages celebrate faith and artistry together.",
+   "title": "Small Trades: Real and Imagined, 1480–1950",
+   "start": "2027-03-25",
+   "end": "2027-08-08",
+   "note": null,
+   "url": "https://www.metmuseum.org/exhibitions/small-trades-real-and-imagined-1480-1950",
+   "hook": "If you love seeing ordinary labor dignified as art, workers and their crafts have never looked so noble.",
    "moods": [
     "deep",
-    "quiet",
     "guests"
    ],
-   "image": "https://cdn.sanity.io/images/cctd4ker/production/0962c69139feffd21a6d63e41b84caa12d7674f6-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/27b4f2bfd3331ebf45974f44aa892a9a4378fff3-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
   },
   {
    "museum": "met",
@@ -770,7 +593,7 @@
    "title": "The American Guitar: A Twentieth-Century Icon",
    "start": "2027-03-21",
    "end": null,
-   "note": null,
+   "note": "Ongoing",
    "url": "https://www.metmuseum.org/exhibitions/the-american-guitar-a-twentieth-century-icon",
    "hook": "If you like a guitar solo that goes on a little too long, you'll love this.",
    "moods": [
@@ -779,54 +602,6 @@
     "kids"
    ],
    "image": "https://cdn.sanity.io/images/cctd4ker/production/247336cef9dfd60723f3e125e3afaaf46c75c025-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
-  },
-  {
-   "museum": "met",
-   "venue": "The Met",
-   "title": "The American Wing at 100",
-   "start": null,
-   "end": null,
-   "note": "Ongoing",
-   "url": "https://www.metmuseum.org/exhibitions/the-american-wing-at-100",
-   "hook": "Want to understand America through art? A golden archer celebrates a century of collecting and culture.",
-   "moods": [
-    "guests",
-    "deep",
-    "quiet"
-   ],
-   "image": "https://cdn.sanity.io/images/cctd4ker/production/a8cd0feb5aebb6e8231a8299b2f3adfbc64283f2-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
-  },
-  {
-   "museum": "met",
-   "venue": "The Met",
-   "title": "The British Galleries",
-   "start": null,
-   "end": null,
-   "note": "Ongoing",
-   "url": "https://www.metmuseum.org/exhibitions/british-galleries",
-   "hook": "If you love British history and decorative splendor, centuries of design parade through elegant galleries.",
-   "moods": [
-    "guests",
-    "deep",
-    "quiet"
-   ],
-   "image": "https://cdn.sanity.io/images/cctd4ker/production/9f47f6bed39c7b0c140ee3f3da424333225a7759-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
-  },
-  {
-   "museum": "met",
-   "venue": "The Met",
-   "title": "The Calculated Curve: Eighteenth-Century American Furniture",
-   "start": null,
-   "end": null,
-   "note": "Ongoing",
-   "url": "https://www.metmuseum.org/exhibitions/the-calculated-curve-eighteenth-century-american-furniture",
-   "hook": "If you appreciate proportion and practical elegance, wooden chairs and dressers prove form and function dance.",
-   "moods": [
-    "quiet",
-    "deep",
-    "guests"
-   ],
-   "image": "https://cdn.sanity.io/images/cctd4ker/production/a82313025bd634c0d45b155eaedb5f7916f29f75-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
   },
   {
    "museum": "met",
@@ -916,22 +691,6 @@
     "blue"
    ],
    "image": "https://cdn.sanity.io/images/cctd4ker/production/abf4e5ddf505febcc7fb7ab2a93127ce62d64adb-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
-  },
-  {
-   "museum": "met",
-   "venue": "The Met",
-   "title": "Wedding Attire: Three Cultures, One Celebration",
-   "start": null,
-   "end": null,
-   "note": "Ongoing",
-   "url": "https://www.metmuseum.org/exhibitions/wedding-attire-three-cultures-one-celebration",
-   "hook": "Bringing curiosity about global traditions? Embroidered robes celebrate love across three cultures.",
-   "moods": [
-    "guests",
-    "fun",
-    "quiet"
-   ],
-   "image": "https://cdn.sanity.io/images/cctd4ker/production/0f2e187345d1c9637e4acb53371ace7d662813f8-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
   },
   {
    "museum": "moma",
