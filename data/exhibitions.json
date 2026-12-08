@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:02:43.820Z",
+ "updated": "2026-12-08T21:29:49.949Z",
  "museums": {
   "met": "The Met",
   "moma": "MoMA",
@@ -16,9 +16,10 @@
    "directError": "HTTP 429 from https://www.metmuseum.org/exhibitions"
   },
   "moma": {
-   "ok": false,
-   "count": 2,
-   "error": "page fetch through the AI service failed (url_not_in_prior_context) [direct attempt: HTTP 403 from https://www.moma.org/calendar/exhibitions]"
+   "ok": true,
+   "count": 23,
+   "via": "ai service",
+   "directError": "HTTP 403 from https://www.moma.org/calendar/exhibitions"
   },
   "gug": {
    "ok": true,
@@ -773,7 +774,7 @@
    "title": "The American Guitar: A Twentieth-Century Icon",
    "start": "2027-03-21",
    "end": null,
-   "note": "Ongoing",
+   "note": null,
    "url": "https://www.metmuseum.org/exhibitions/the-american-guitar-a-twentieth-century-icon",
    "hook": "If you like a guitar solo that goes on a little too long, you'll love this.",
    "moods": [
@@ -935,15 +936,177 @@
   {
    "museum": "moma",
    "venue": "MoMA",
-   "title": "Taking Back Our Space: Photographic Perspectives",
-   "start": "2026-09-20",
-   "end": "2027-05-31",
-   "note": "Spring 2027",
-   "url": "https://www.moma.org/calendar/exhibitions/taking-back-our-space-photographic-perspectives",
-   "hook": "If you're moved by photography that centers marginalized voices, this exhibition reclaims narratives and spaces.",
+   "title": "Ana Mendieta: A Retrospective",
+   "start": "2027-12-12",
+   "end": "2028-04-15",
+   "note": null,
+   "url": "https://www.moma.org/calendar/exhibitions#ana-mendieta-a-retrospective",
+   "hook": "Want to experience art that merges body, earth, and raw emotion?",
    "moods": [
     "deep",
-    "guests",
+    "guests"
+   ],
+   "image": null
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
+   "title": "Architects of Liberation: Modernism in Western Africa",
+   "start": null,
+   "end": "2027-01-02",
+   "note": null,
+   "url": "https://www.moma.org/calendar/exhibitions#architects-of-liberation-modernism-in-western-africa",
+   "hook": "If you like art that challenges Western narratives, discover modernism's African roots.",
+   "moods": [
+    "deep",
+    "guests"
+   ],
+   "image": null
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
+   "title": "Bold Is Better: '80s and '90s Design",
+   "start": "2027-01-17",
+   "end": "2027-05-22",
+   "note": null,
+   "url": "https://www.moma.org/calendar/exhibitions#bold-is-better-80s-and-90s-design",
+   "hook": "If you like design that dares to be bold and utterly unapologetic, dive in.",
+   "moods": [
+    "fun",
+    "guests"
+   ],
+   "image": null
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
+   "title": "Brancusi: The Artist and His Studio",
+   "start": null,
+   "end": "2027-02-27",
+   "note": null,
+   "url": "https://www.moma.org/calendar/exhibitions#brancusi-the-artist-and-his-studio",
+   "hook": "If you like sculpture that distills form to its purest essence, Brancusi awaits.",
+   "moods": [
+    "quiet",
+    "guests"
+   ],
+   "image": null
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
+   "title": "Build and Balance like Brancusi",
+   "start": null,
+   "end": "2027-02-17",
+   "note": null,
+   "url": "https://www.moma.org/calendar/exhibitions#build-and-balance-like-brancusi",
+   "hook": "Bringing kids? Hands-on creative play inspired by a sculptural master.",
+   "moods": [
+    "fun",
+    "kids"
+   ],
+   "image": null
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
+   "title": "Creativity Lab: Art of the Book",
+   "start": null,
+   "end": "2027-03-14",
+   "note": null,
+   "url": "https://www.moma.org/calendar/exhibitions#creativity-lab-art-of-the-book",
+   "hook": "Want to explore how artists transform books into something extraordinary?",
+   "moods": [
+    "quiet",
+    "fun"
+   ],
+   "image": null
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
+   "title": "Eva Hesse: Wild Space, 1957–1970",
+   "start": "2027-05-30",
+   "end": "2027-09-25",
+   "note": null,
+   "url": "https://www.moma.org/calendar/exhibitions#eva-hesse-wild-space-1957-1970",
+   "hook": "If you've ever seen sculpture that breaks all the rules, Hesse is essential.",
+   "moods": [
+    "deep",
+    "guests"
+   ],
+   "image": null
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
+   "title": "Freedom and Futures: Emancipatory Art in Africa, 1956–1982",
+   "start": "2027-05-03",
+   "end": "2027-08-14",
+   "note": null,
+   "url": "https://www.moma.org/calendar/exhibitions#freedom-and-futures-emancipatory-art-in-africa-1956-1982",
+   "hook": "If you like art as an act of liberation and hope, this matters.",
+   "moods": [
+    "deep",
+    "guests"
+   ],
+   "image": null
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
+   "title": "Full Disclosure: The Edge of Information Design",
+   "start": null,
+   "end": "2027-06-13",
+   "note": null,
+   "url": "https://www.moma.org/calendar/exhibitions#full-disclosure-the-edge-of-information-design",
+   "hook": "Want to see how data, design, and storytelling intersect in unexpected ways?",
+   "moods": [
+    "deep"
+   ],
+   "image": null
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
+   "title": "Hyundai Card First Look: R. Buckminster Fuller",
+   "start": "2026-11-12",
+   "end": null,
+   "note": "Spring 2027",
+   "url": "https://www.moma.org/calendar/exhibitions#hyundai-card-first-look-r-buckminster-fuller",
+   "hook": "Want to see the future through a visionary inventor's eyes?",
+   "moods": [
+    "deep",
+    "guests"
+   ],
+   "image": null
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
+   "title": "It's Alive! A Century of Animation from the Collection",
+   "start": "2026-08-01",
+   "end": null,
+   "note": "Summer 2027",
+   "url": "https://www.moma.org/calendar/exhibitions#it-s-alive-a-century-of-animation-from-the-collection",
+   "hook": "Bringing kids or feeling playful? A century of animation magic awaits.",
+   "moods": [
+    "fun",
+    "kids"
+   ],
+   "image": null
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
+   "title": "Jakob Kudsk Steensen: Wetland",
+   "start": null,
+   "end": "2027-03-07",
+   "note": null,
+   "url": "https://www.moma.org/calendar/exhibitions#jakob-kudsk-steensen-wetland",
+   "hook": "Want to wander through immersive nature-inspired environments that calm the soul?",
+   "moods": [
     "quiet"
    ],
    "image": null
@@ -951,16 +1114,163 @@
   {
    "museum": "moma",
    "venue": "MoMA",
-   "title": "The Sumptuous Discovery of Gotham a Go-Go",
-   "start": "2025-03-08",
-   "end": null,
-   "note": "ongoing",
-   "url": "https://www.moma.org/calendar/exhibitions/the-sumptuous-discovery-of-gotham-a-go-go",
-   "hook": "If you want to celebrate New York's vibrant design and pop culture, this installation captures the city's spirit.",
+   "title": "Mondrian Boogie Woogie",
+   "start": "2027-03-21",
+   "end": "2027-07-31",
+   "note": null,
+   "url": "https://www.moma.org/calendar/exhibitions#mondrian-boogie-woogie",
+   "hook": "Want to feel the energy and rhythm of modern art's most dynamic painter?",
    "moods": [
     "fun",
-    "guests",
+    "guests"
+   ],
+   "image": null
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
+   "title": "Na Mira: NO SMOKING",
+   "start": null,
+   "end": "2027-02-15",
+   "note": null,
+   "url": "https://www.moma.org/calendar/exhibitions#na-mira-no-smoking",
+   "hook": "Want to explore art that challenges social norms and provokes honest dialogue?",
+   "moods": [
+    "deep"
+   ],
+   "image": null
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
+   "title": "Nilima Sheikh: Fractured Skies",
+   "start": null,
+   "end": "2027-06-13",
+   "note": null,
+   "url": "https://www.moma.org/calendar/exhibitions#nilima-sheikh-fractured-skies",
+   "hook": "If you like lyrical painting that merges landscape and memory, step inside.",
+   "moods": [
+    "quiet",
+    "deep"
+   ],
+   "image": null
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
+   "title": "Odili Donald Odita: Songs from Life",
+   "start": null,
+   "end": "2027-02-21",
+   "note": null,
+   "url": "https://www.moma.org/calendar/exhibitions#odili-donald-odita-songs-from-life",
+   "hook": "If you like vibrant color and abstract forms that sing, this is for you.",
+   "moods": [
+    "fun",
+    "deep"
+   ],
+   "image": null
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
+   "title": "Philip Guston: In the Studio",
+   "start": null,
+   "end": "2027-02-07",
+   "note": null,
+   "url": "https://www.moma.org/calendar/exhibitions#philip-guston-in-the-studio",
+   "hook": "If you've ever wondered what happens inside an artist's mind, see Guston's raw vision.",
+   "moods": [
+    "deep",
+    "guests"
+   ],
+   "image": null
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
+   "title": "Pierre Huyghe: UUmwelt",
+   "start": null,
+   "end": "2027-01-24",
+   "note": null,
+   "url": "https://www.moma.org/calendar/exhibitions#pierre-huyghe-uumwelt",
+   "hook": "Want art that blurs nature, technology, and perception into something entirely new?",
+   "moods": [
+    "deep"
+   ],
+   "image": null
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
+   "title": "Taking Back Our Space: Photographic Perspectives",
+   "start": null,
+   "end": "2027-05-02",
+   "note": null,
+   "url": "https://www.moma.org/calendar/exhibitions#taking-back-our-space-photographic-perspectives",
+   "hook": "If you like photography that reclaims voices and reshapes narratives, come explore.",
+   "moods": [
+    "deep",
+    "guests"
+   ],
+   "image": null
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
+   "title": "The Modern Window: Sofía Sinibaldi",
+   "start": "2026-11-06",
+   "end": "2027-10-01",
+   "note": null,
+   "url": "https://www.moma.org/calendar/exhibitions#the-modern-window-sof-a-sinibaldi",
+   "hook": "If you like intimate moments caught between worlds, look through this window.",
+   "moods": [
+    "quiet",
+    "deep"
+   ],
+   "image": null
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
+   "title": "The Surrealist Book: Tomorrow Lives in Mirrors",
+   "start": null,
+   "end": "2027-01-23",
+   "note": null,
+   "url": "https://www.moma.org/calendar/exhibitions#the-surrealist-book-tomorrow-lives-in-mirrors",
+   "hook": "If you like dreamlike imagery and experimental design, step into surrealist worlds.",
+   "moods": [
+    "deep",
     "quiet"
+   ],
+   "image": null
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
+   "title": "William H. Johnson: Up North, Down South",
+   "start": "2027-09-26",
+   "end": "2028-02-06",
+   "note": null,
+   "url": "https://www.moma.org/calendar/exhibitions#william-h-johnson-up-north-down-south",
+   "hook": "If you like American art that captures both struggle and joy, discover Johnson.",
+   "moods": [
+    "deep",
+    "guests"
+   ],
+   "image": null
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
+   "title": "Yoko Ono: IMAGINE PEACE",
+   "start": "2026-09-03",
+   "end": null,
+   "note": "Spring 2027",
+   "url": "https://www.moma.org/calendar/exhibitions#yoko-ono-imagine-peace",
+   "hook": "If you like art that calls for peace and human connection, this speaks.",
+   "moods": [
+    "deep",
+    "guests"
    ],
    "image": null
   },
