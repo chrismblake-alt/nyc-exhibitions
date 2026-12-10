@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:29:49.949Z",
+ "updated": "2026-12-10T00:14:59.511Z",
  "museums": {
   "met": "The Met",
   "moma": "MoMA",
@@ -17,7 +17,7 @@
   },
   "moma": {
    "ok": true,
-   "count": 23,
+   "count": 18,
    "via": "ai service",
    "directError": "HTTP 403 from https://www.moma.org/calendar/exhibitions"
   },
@@ -94,7 +94,7 @@
    "venue": "The Frick",
    "title": "Siena: The Art of Bronze, 1450–1500",
    "start": "2026-10-15",
-   "end": "2027-01-17",
+   "end": "2027-01-18",
    "note": null,
    "url": "https://www.frick.org/exhibitions/siena",
    "hook": "Want to impress your partner with something deep? Renaissance Italy and the glow of old bronze.",
@@ -139,7 +139,7 @@
   {
    "museum": "gug",
    "venue": "Guggenheim",
-   "title": "Taryn Simon | Father Country I Do Love You",
+   "title": "TARYN SIMON FATHER COUNTRY I DO LOVE YOU",
    "start": "2026-09-18",
    "end": "2027-03-14",
    "note": null,
@@ -157,7 +157,7 @@
    "title": "A King's Carpet: Louis XIV and the Savonnerie",
    "start": "2026-10-01",
    "end": "2028-03-05",
-   "note": null,
+   "note": "Through March 5, 2028",
    "url": "https://www.metmuseum.org/exhibitions/a-kings-carpet-louis-xiv-and-the-savonnerie",
    "hook": "If you like rugs so fancy you'd be afraid to walk on them, you'll love this.",
    "moods": [
@@ -186,7 +186,7 @@
    "title": "A Long Shadow: Postwar Japan Through the Lens",
    "start": "2026-11-01",
    "end": "2027-05-02",
-   "note": null,
+   "note": "Through May 2, 2027",
    "url": "https://www.metmuseum.org/exhibitions/a-long-shadow-postwar-japan-through-the-lens",
    "hook": "Feeling the weight of history? Photographers captured Japan's struggle toward light.",
    "moods": [
@@ -217,7 +217,7 @@
    "title": "Afterlives: Contemporary Art in the Byzantine Crypt",
    "start": "2026-10-01",
    "end": "2027-01-10",
-   "note": null,
+   "note": "Through January 10, 2027",
    "url": "https://www.metmuseum.org/exhibitions/afterlives-contemporary-art-in-the-byzantine-crypt",
    "hook": "Want to impress your partner with something deep? New art hiding in an old crypt.",
    "moods": [
@@ -320,7 +320,7 @@
    "title": "Celebrating the Year of the Horse",
    "start": "2026-12-01",
    "end": "2027-01-26",
-   "note": null,
+   "note": "Through January 26, 2027",
    "url": "https://www.metmuseum.org/exhibitions/celebrating-the-year-of-the-horse",
    "hook": "Bringing a horse-crazy kid? Horses in every size and century.",
    "moods": [
@@ -334,7 +334,7 @@
    "title": "Chasing Clouds",
    "start": "2026-10-01",
    "end": "2027-02-28",
-   "note": null,
+   "note": "Through February 28, 2027",
    "url": "https://www.metmuseum.org/exhibitions/chasing-clouds",
    "hook": "Feeling melancholy? Spend an hour looking at nothing but sky.",
    "moods": [
@@ -350,7 +350,7 @@
    "title": "Christmas Tree and Neapolitan Baroque Crèche",
    "start": "2026-11-01",
    "end": "2027-01-06",
-   "note": null,
+   "note": "Through January 6, 2027",
    "url": "https://www.metmuseum.org/exhibitions/christmas-tree-and-neapolitan-baroque-creche-2026",
    "hook": "Feeling festive? Experience holiday magic through towering trees and intricate nativity scenes.",
    "moods": [
@@ -366,7 +366,7 @@
    "title": "City of Memory: Nanjing in the Seventeenth Century",
    "start": "2026-10-01",
    "end": "2027-01-03",
-   "note": null,
+   "note": "Through January 3, 2027",
    "url": "https://www.metmuseum.org/exhibitions/city-of-memory-nanjing-in-the-17th-century",
    "hook": "Feeling melancholy? Lose yourself in misty mountains painted in ink.",
    "moods": [
@@ -381,7 +381,7 @@
    "title": "Costume Art",
    "start": "2026-10-01",
    "end": "2027-01-10",
-   "note": null,
+   "note": "Through January 10, 2027",
    "url": "https://www.metmuseum.org/exhibitions/costume-art",
    "hook": "If you like people-watching purely for the outfits, you'll love this.",
    "moods": [
@@ -396,7 +396,7 @@
    "title": "Cottage Industry: The Val-Kill Furniture Shop",
    "start": "2026-10-01",
    "end": "2027-05-09",
-   "note": null,
+   "note": "Through May 9, 2027",
    "url": "https://www.metmuseum.org/exhibitions/cottage-industry-the-val-kill-furniture-shop",
    "hook": "If you like handmade furniture and Eleanor Roosevelt's side projects, you'll love this.",
    "moods": [
@@ -426,7 +426,7 @@
    "title": "David Hartt: Peripheries",
    "start": "2026-10-01",
    "end": "2027-02-07",
-   "note": null,
+   "note": "Through February 7, 2027",
    "url": "https://www.metmuseum.org/exhibitions/david-hartt-peripheries",
    "hook": "If you like the quiet edge of town where nothing and everything happens, you'll love this.",
    "moods": [
@@ -441,7 +441,7 @@
    "title": "Decorative Arts in China, 1000 to the Present",
    "start": "2026-07-25",
    "end": null,
-   "note": "Ongoing",
+   "note": "July 25, 2026–Ongoing",
    "url": "https://www.metmuseum.org/exhibitions/decorative-arts-in-china-1000-to-the-present",
    "hook": "If you're enchanted by functional beauty, discover how Chinese artisans elevated daily objects to fine art.",
    "moods": [
@@ -472,7 +472,7 @@
    "title": "Designing the Gilded Age: Drawings from the Studios of Louis C. Tiffany",
    "start": "2026-10-01",
    "end": "2027-02-07",
-   "note": null,
+   "note": "Through February 7, 2027",
    "url": "https://www.metmuseum.org/exhibitions/designing-the-gilded-age-drawings-from-the-studios-of-louis-c-tiffany",
    "hook": "If you like stained-glass lamps and Gilded Age mansions, you'll love this.",
    "moods": [
@@ -487,7 +487,7 @@
    "title": "Ecologies of Painting",
    "start": "2026-10-01",
    "end": "2027-01-18",
-   "note": null,
+   "note": "Through January 18, 2027",
    "url": "https://www.metmuseum.org/exhibitions/ecologies-of-painting",
    "hook": "If you like landscapes where the trees and mountains are the real stars, you'll love this.",
    "moods": [
@@ -548,7 +548,7 @@
    "title": "Flip Sides: Seeing Korean Art Anew",
    "start": "2026-10-01",
    "end": "2027-05-31",
-   "note": null,
+   "note": "Through May 31, 2027",
    "url": "https://www.metmuseum.org/exhibitions/flip-sides-seeing-korean-art-anew",
    "hook": "If you've ever snuck around a sculpture to see what's on the back, this one's for you.",
    "moods": [
@@ -577,7 +577,7 @@
    "title": "Household Gods: Hindu Devotional Prints, 1860–1930",
    "start": "2026-10-01",
    "end": "2027-06-27",
-   "note": null,
+   "note": "Through June 27, 2027",
    "url": "https://www.metmuseum.org/exhibitions/household-gods-hindu-devotional-prints-1860-1930",
    "hook": "Need a jolt? These prints have the color turned all the way up.",
    "moods": [
@@ -591,7 +591,7 @@
    "title": "Krasner and Pollock: Past Continuous",
    "start": "2026-10-01",
    "end": "2027-01-31",
-   "note": null,
+   "note": "Through January 31, 2027",
    "url": "https://www.metmuseum.org/exhibitions/krasner-and-pollock-past-continuous",
    "hook": "Want to impress your partner with something deep? Two painters, one marriage and a lot of splattered paint.",
    "moods": [
@@ -637,7 +637,7 @@
    "title": "Marketing the Gilded Age: Advertising Publications from the Studios of Louis C. Tiffany",
    "start": "2026-10-01",
    "end": "2027-02-16",
-   "note": null,
+   "note": "Through February 16, 2027",
    "url": "https://www.metmuseum.org/exhibitions/marketing-the-gilded-age-advertising-publications-from-the-studios-of-louis-c-tiffany",
    "hook": "Want to see how beauty sold dreams? Tiffany's advertising reveals a gilded age's glamorous vision.",
    "moods": [
@@ -667,7 +667,7 @@
    "title": "Orientalism: Between Fact and Fantasy",
    "start": "2026-10-01",
    "end": "2027-02-28",
-   "note": null,
+   "note": "Through February 28, 2027",
    "url": "https://www.metmuseum.org/exhibitions/orientalism-between-fact-and-fantasy",
    "hook": "In the mood to question a good story? These are travel tales that got better with every retelling.",
    "moods": [
@@ -697,7 +697,7 @@
    "title": "Rediscovering Della Robbia at The Met",
    "start": "2026-10-01",
    "end": "2028-01-17",
-   "note": null,
+   "note": "Through January 17, 2028",
    "url": "https://www.metmuseum.org/exhibitions/rediscovering-della-robbia-at-the-met",
    "hook": "If you like glossy blue-and-white ceramics that have stayed bright for 500 years, you'll love this.",
    "moods": [
@@ -758,7 +758,7 @@
    "title": "Tapa: Art of the Gift in Polynesia",
    "start": "2026-10-01",
    "end": "2027-12-12",
-   "note": null,
+   "note": "Through December 12, 2027",
    "url": "https://www.metmuseum.org/exhibitions/tapa-art-of-the-gift-in-polynesia",
    "hook": "If you love textiles as acts of love and ceremony, these hand-beaten cloths sing with meaning.",
    "moods": [
@@ -774,7 +774,7 @@
    "title": "The American Guitar: A Twentieth-Century Icon",
    "start": "2027-03-21",
    "end": null,
-   "note": null,
+   "note": "March 21, 2027-Ongoing",
    "url": "https://www.metmuseum.org/exhibitions/the-american-guitar-a-twentieth-century-icon",
    "hook": "If you like a guitar solo that goes on a little too long, you'll love this.",
    "moods": [
@@ -866,7 +866,7 @@
    "title": "The Genesis Facade Commission: Liu Wei, Speculation",
    "start": "2026-10-01",
    "end": "2027-06-08",
-   "note": null,
+   "note": "Through June 8, 2027",
    "url": "https://www.metmuseum.org/exhibitions/the-genesis-facade-commission-liu-wei",
    "hook": "Short on time? This is art you can see before you even buy a ticket.",
    "moods": [
@@ -895,7 +895,7 @@
    "title": "The Infinite Artistry of Japanese Ceramics",
    "start": "2026-10-01",
    "end": "2027-08-08",
-   "note": null,
+   "note": "Through August 8, 2027",
    "url": "https://www.metmuseum.org/exhibitions/the-infinite-artistry-of-japanese-ceramics",
    "hook": "Want a quiet date? Tea bowls so perfect you'd never dare drink from them.",
    "moods": [
@@ -910,7 +910,7 @@
    "title": "There Are No Words: Si Lewen's Parade",
    "start": "2026-10-01",
    "end": "2027-01-05",
-   "note": null,
+   "note": "Through January 5, 2027",
    "url": "https://www.metmuseum.org/exhibitions/there-are-no-words-si-lewens-parade",
    "hook": "Feeling melancholy? Here's a story told without a single word.",
    "moods": [
@@ -966,7 +966,7 @@
   {
    "museum": "moma",
    "venue": "MoMA",
-   "title": "Bold Is Better: '80s and '90s Design",
+   "title": "Bold Is Better: 80s and 90s Design",
    "start": "2027-01-17",
    "end": "2027-05-22",
    "note": null,
@@ -990,36 +990,6 @@
    "moods": [
     "quiet",
     "guests"
-   ],
-   "image": null
-  },
-  {
-   "museum": "moma",
-   "venue": "MoMA",
-   "title": "Build and Balance like Brancusi",
-   "start": null,
-   "end": "2027-02-17",
-   "note": null,
-   "url": "https://www.moma.org/calendar/exhibitions#build-and-balance-like-brancusi",
-   "hook": "Bringing kids? Hands-on creative play inspired by a sculptural master.",
-   "moods": [
-    "fun",
-    "kids"
-   ],
-   "image": null
-  },
-  {
-   "museum": "moma",
-   "venue": "MoMA",
-   "title": "Creativity Lab: Art of the Book",
-   "start": null,
-   "end": "2027-03-14",
-   "note": null,
-   "url": "https://www.moma.org/calendar/exhibitions#creativity-lab-art-of-the-book",
-   "hook": "Want to explore how artists transform books into something extraordinary?",
-   "moods": [
-    "quiet",
-    "fun"
    ],
    "image": null
   },
@@ -1070,24 +1040,9 @@
   {
    "museum": "moma",
    "venue": "MoMA",
-   "title": "Hyundai Card First Look: R. Buckminster Fuller",
-   "start": "2026-11-12",
-   "end": null,
-   "note": "Spring 2027",
-   "url": "https://www.moma.org/calendar/exhibitions#hyundai-card-first-look-r-buckminster-fuller",
-   "hook": "Want to see the future through a visionary inventor's eyes?",
-   "moods": [
-    "deep",
-    "guests"
-   ],
-   "image": null
-  },
-  {
-   "museum": "moma",
-   "venue": "MoMA",
    "title": "It's Alive! A Century of Animation from the Collection",
    "start": "2026-08-01",
-   "end": null,
+   "end": "2027-06-30",
    "note": "Summer 2027",
    "url": "https://www.moma.org/calendar/exhibitions#it-s-alive-a-century-of-animation-from-the-collection",
    "hook": "Bringing kids or feeling playful? A century of animation magic awaits.",
@@ -1217,21 +1172,6 @@
   {
    "museum": "moma",
    "venue": "MoMA",
-   "title": "The Modern Window: Sofía Sinibaldi",
-   "start": "2026-11-06",
-   "end": "2027-10-01",
-   "note": null,
-   "url": "https://www.moma.org/calendar/exhibitions#the-modern-window-sof-a-sinibaldi",
-   "hook": "If you like intimate moments caught between worlds, look through this window.",
-   "moods": [
-    "quiet",
-    "deep"
-   ],
-   "image": null
-  },
-  {
-   "museum": "moma",
-   "venue": "MoMA",
    "title": "The Surrealist Book: Tomorrow Lives in Mirrors",
    "start": null,
    "end": "2027-01-23",
@@ -1253,21 +1193,6 @@
    "note": null,
    "url": "https://www.moma.org/calendar/exhibitions#william-h-johnson-up-north-down-south",
    "hook": "If you like American art that captures both struggle and joy, discover Johnson.",
-   "moods": [
-    "deep",
-    "guests"
-   ],
-   "image": null
-  },
-  {
-   "museum": "moma",
-   "venue": "MoMA",
-   "title": "Yoko Ono: IMAGINE PEACE",
-   "start": "2026-09-03",
-   "end": null,
-   "note": "Spring 2027",
-   "url": "https://www.moma.org/calendar/exhibitions#yoko-ono-imagine-peace",
-   "hook": "If you like art that calls for peace and human connection, this speaks.",
    "moods": [
     "deep",
     "guests"
