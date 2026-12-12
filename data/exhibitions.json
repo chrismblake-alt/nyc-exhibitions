@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T02:49:09.623Z",
+ "updated": "2026-12-12T02:38:57.290Z",
  "museums": {
   "met": "The Met",
   "moma": "MoMA",
@@ -11,13 +11,13 @@
  "status": {
   "met": {
    "ok": true,
-   "count": 36,
+   "count": 52,
    "via": "ai service",
    "directError": "HTTP 429 from https://www.metmuseum.org/exhibitions"
   },
   "moma": {
    "ok": true,
-   "count": 27,
+   "count": 24,
    "via": "ai service",
    "directError": "HTTP 403 from https://www.moma.org/calendar/exhibitions"
   },
@@ -228,6 +228,66 @@
   {
    "museum": "met",
    "venue": "The Met",
+   "title": "Art of Native America: The Charles and Valerie Diker Collection",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.metmuseum.org/exhibitions/art-of-native-america-diker-collection",
+   "hook": "Want to honor the artistry of Native peoples? This collection spans textiles, baskets, and spiritual objects.",
+   "moods": [
+    "deep",
+    "guests"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/cc7db4562568666d922df90241ecb24c726eb1e4-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
+   "museum": "met",
+   "venue": "The Met",
+   "title": "Arts of Africa",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.metmuseum.org/exhibitions/arts-of-africa",
+   "hook": "If you love sculpture and masks with presence, Africa's diverse artistic traditions hold infinite surprises.",
+   "moods": [
+    "deep",
+    "guests"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/fc460c2783c573bd0904b742d433178a4cc8856d-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
+   "museum": "met",
+   "venue": "The Met",
+   "title": "Arts of Oceania",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.metmuseum.org/exhibitions/arts-of-oceania",
+   "hook": "If you're drawn to ancestral sculpture and spiritual art, these towering Oceanic works command the room.",
+   "moods": [
+    "deep",
+    "guests"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/bd19c9299e817c2ffff4e6c01e21cf4e8684a302-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
+   "museum": "met",
+   "venue": "The Met",
+   "title": "Arts of the Ancient Americas",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.metmuseum.org/exhibitions/arts-of-the-ancient-americas",
+   "hook": "Want to wander through millennia of Aztec, Maya, and Inca ingenuity? These masterworks astound visitors.",
+   "moods": [
+    "deep",
+    "guests"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/8085b5b608bffc5be90cd079c676c53790c91762-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
+   "museum": "met",
+   "venue": "The Met",
    "title": "Baseball Cards from the Collection of Jefferson R. Burdick",
    "start": "2027-01-07",
    "end": "2027-05-31",
@@ -238,6 +298,21 @@
     "fun"
    ],
    "image": "https://cdn.sanity.io/images/cctd4ker/production/045caefaeb38ff7e5e7f7ace1c8196b0753a7901-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
+   "museum": "met",
+   "venue": "The Met",
+   "title": "Before Yesterday We Could Fly: An Afrofuturist Period Room",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.metmuseum.org/exhibitions/afrofuturist-period-room",
+   "hook": "Want to experience a visionary space that blends Black culture with imagined futures? This room radiates possibility.",
+   "moods": [
+    "fun",
+    "deep"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/eb835a48b4ccc4587344f0703a2972142761d95b-5121x2880.jpg?w=640&q=70&fit=clip&auto=format"
   },
   {
    "museum": "met",
@@ -333,6 +408,21 @@
   {
    "museum": "met",
    "venue": "The Met",
+   "title": "Cycladic Art",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.metmuseum.org/exhibitions/cycladic-art",
+   "hook": "If minimalist forms move you, these 5,000-year-old marble figures have haunted artists ever since.",
+   "moods": [
+    "quiet",
+    "deep"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/4236b335571cf73d4d3e70ee11239b06b504b71d-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
+   "museum": "met",
+   "venue": "The Met",
    "title": "David Hartt: Peripheries",
    "start": "2026-10-01",
    "end": "2027-02-07",
@@ -360,6 +450,21 @@
     "guests"
    ],
    "image": "https://cdn.sanity.io/images/cctd4ker/production/c28bec4939243d5407531286289275aa9689028c-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
+   "museum": "met",
+   "venue": "The Met",
+   "title": "Defensive Display: Shields from The Met Collection",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.metmuseum.org/exhibitions/defensive-display-shields-from-the-met-collection",
+   "hook": "Want to marvel at metalwork as functional art? These ornate shields combine brutal practicality with beauty.",
+   "moods": [
+    "deep",
+    "guests"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/f899defe4207ddc1156694b63af1181963b7dfc2-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
   },
   {
    "museum": "met",
@@ -405,6 +510,21 @@
     "deep"
    ],
    "image": "https://cdn.sanity.io/images/cctd4ker/production/ec4cb450b46334605bf6ceefdd609bb7b2b0b6ac-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
+   "museum": "met",
+   "venue": "The Met",
+   "title": "Fabergé from the Matilda Geddings Gray Foundation Collection",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.metmuseum.org/exhibitions/faberge",
+   "hook": "Want to see treasures that make you believe in magic? Fabergé's jeweled eggs and objects are pure enchantment.",
+   "moods": [
+    "fun",
+    "guests"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/3ca7e9b85d298dbaeddaa86bea763504eb8a45ec-1920x1080.jpg?w=640&q=70&fit=clip&auto=format"
   },
   {
    "museum": "met",
@@ -484,6 +604,36 @@
   {
    "museum": "met",
    "venue": "The Met",
+   "title": "Layered Narratives: The Northern Renaissance Gallery",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.metmuseum.org/exhibitions/layered-narratives-the-northern-renaissance-gallery",
+   "hook": "If you're enchanted by ornate medieval metalwork and narrative richness, this room gleams with possibility.",
+   "moods": [
+    "deep",
+    "quiet"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/5a05bf7c13b551b9e04394849ec345fa3862aa20-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
+   "museum": "met",
+   "venue": "The Met",
+   "title": "Look Again: European Paintings 1300–1800",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.metmuseum.org/exhibitions/look-again-european-paintings-1300-1800",
+   "hook": "Want to explore old masters in a playful, intimate way? This curatorial game invites you to see faces differently.",
+   "moods": [
+    "fun",
+    "deep"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/9d51408cacf6affc8fe1b1fc60a2796d766fdb77-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
+   "museum": "met",
+   "venue": "The Met",
    "title": "Marketing the Gilded Age: Advertising Publications from the Studios of Louis C. Tiffany",
    "start": "2026-10-01",
    "end": "2027-02-16",
@@ -495,6 +645,21 @@
     "guests"
    ],
    "image": "https://cdn.sanity.io/images/cctd4ker/production/98473f0820a45b8d566aeedd8ec099e4f4484d83-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
+   "museum": "met",
+   "venue": "The Met",
+   "title": "Michael Lin: Pentachrome",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.metmuseum.org/exhibitions/michael-lin-pentachrome",
+   "hook": "Need a room that blooms with botanical patterns in soothing colors? This living wall brings nature inside.",
+   "moods": [
+    "quiet",
+    "fun"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/5794d4bb2885d23bcc592b5d4c5cc69c46572dac-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
   },
   {
    "museum": "met",
@@ -560,6 +725,21 @@
   {
    "museum": "met",
    "venue": "The Met",
+   "title": "Renaissance Masterpieces of Judaica: The Mishneh Torah and The Rothschild Mahzor",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.metmuseum.org/exhibitions/renaissance-masterpieces",
+   "hook": "If illuminated manuscripts mesmerize you, these Jewish masterpieces glow with golden centuries of faith.",
+   "moods": [
+    "quiet",
+    "deep"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/0962c69139feffd21a6d63e41b84caa12d7674f6-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
+   "museum": "met",
+   "venue": "The Met",
    "title": "Small Trades: Real and Imagined, 1480–1950",
    "start": "2027-03-25",
    "end": "2027-08-08",
@@ -603,6 +783,51 @@
     "kids"
    ],
    "image": "https://cdn.sanity.io/images/cctd4ker/production/247336cef9dfd60723f3e125e3afaaf46c75c025-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
+   "museum": "met",
+   "venue": "The Met",
+   "title": "The American Wing at 100",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.metmuseum.org/exhibitions/the-american-wing-at-100",
+   "hook": "If you appreciate the breadth of American art and design, this century-spanning wing is an essential visit.",
+   "moods": [
+    "guests",
+    "deep"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/a8cd0feb5aebb6e8231a8299b2f3adfbc64283f2-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
+   "museum": "met",
+   "venue": "The Met",
+   "title": "The British Galleries",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.metmuseum.org/exhibitions/british-galleries",
+   "hook": "If you love the pageantry of British design and craftsmanship, these galleries tell stories of empire and style.",
+   "moods": [
+    "deep",
+    "guests"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/9f47f6bed39c7b0c140ee3f3da424333225a7759-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
+   "museum": "met",
+   "venue": "The Met",
+   "title": "The Calculated Curve: Eighteenth-Century American Furniture",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.metmuseum.org/exhibitions/the-calculated-curve-eighteenth-century-american-furniture",
+   "hook": "Want to understand how form follows function beautifully? These chairs and tables are sculptural treasures.",
+   "moods": [
+    "quiet",
+    "deep"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/a82313025bd634c0d45b155eaedb5f7916f29f75-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
   },
   {
    "museum": "met",
@@ -694,6 +919,21 @@
    "image": "https://cdn.sanity.io/images/cctd4ker/production/abf4e5ddf505febcc7fb7ab2a93127ce62d64adb-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
   },
   {
+   "museum": "met",
+   "venue": "The Met",
+   "title": "Wedding Attire: Three Cultures, One Celebration",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.metmuseum.org/exhibitions/wedding-attire-three-cultures-one-celebration",
+   "hook": "Bringing a partner? These magnificent wedding garments from three traditions celebrate love across cultures.",
+   "moods": [
+    "date",
+    "guests"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/0f2e187345d1c9637e4acb53371ace7d662813f8-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
    "museum": "moma",
    "venue": "MoMA",
    "title": "Ana Mendieta: A Retrospective",
@@ -707,7 +947,7 @@
     "blue",
     "guests"
    ],
-   "image": null
+   "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMDEvMjgvNnp2OTlpMzh6dF9BbmFfTWVuZGlldGFfQV9SZXRyb3NwZWN0aXZlLmpwZyJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDAweDIwMDBcdTAwM2UiXV0/Ana-Mendieta_A-Retrospective.jpg?sha=1ac35m4n1k6j0n7nj"
   },
   {
    "museum": "moma",
@@ -715,7 +955,7 @@
    "title": "Architects of Liberation: Modernism in Western Africa",
    "start": null,
    "end": "2027-01-02",
-   "note": null,
+   "note": "Member Last Look, Jan 3",
    "url": "https://www.moma.org/calendar/exhibitions/5906",
    "hook": "Want to discover how newly liberated African nations shaped their futures through bold modern architecture?",
    "moods": [
@@ -728,25 +968,10 @@
   {
    "museum": "moma",
    "venue": "MoMA",
-   "title": "Art Lab: Imagination",
-   "start": null,
-   "end": null,
-   "note": "Ongoing",
-   "url": "https://www.moma.org/calendar/exhibitions/5942",
-   "hook": "Bringing young children to create freely with recycled materials in a playful, exploratory space.",
-   "moods": [
-    "kids",
-    "fun"
-   ],
-   "image": null
-  },
-  {
-   "museum": "moma",
-   "venue": "MoMA",
    "title": "Bold Is Better: '80s and '90s Design",
    "start": "2027-01-17",
    "end": "2027-05-22",
-   "note": null,
+   "note": "Member Previews, Jan 14–16",
    "url": "https://www.moma.org/calendar/exhibitions/5944",
    "hook": "If you love the audacity of neon, asymmetry, and unapologetic maximalism from design's most fearless era.",
    "moods": [
@@ -853,7 +1078,7 @@
    "title": "Hyundai Card First Look: R. Buckminster Fuller",
    "start": "2026-11-12",
    "end": null,
-   "note": "Spring 2027",
+   "note": "Through Spring 2027",
    "url": "https://www.moma.org/calendar/exhibitions/5956",
    "hook": "If you're fascinated by visionary thinking and radical approaches to design and human living.",
    "moods": [
@@ -869,7 +1094,7 @@
    "title": "Hyundai Card First Look: Sheree Hovsepian",
    "start": null,
    "end": "2026-12-13",
-   "note": null,
+   "note": "Last chance",
    "url": "https://www.moma.org/calendar/exhibitions/5908",
    "hook": "If you appreciate intimate works that blend ceramics, photography, and textile into delicate meditations.",
    "moods": [
@@ -884,7 +1109,7 @@
    "title": "It's Alive! A Century of Animation from the Collection",
    "start": "2026-08-01",
    "end": "2027-06-30",
-   "note": "Summer 2027",
+   "note": "Through Summer 2027",
    "url": "https://www.moma.org/calendar/exhibitions/5920",
    "hook": "Feeling nostalgic and playful? Journey through a century of moving drawings and cel-based magic.",
    "moods": [
@@ -911,26 +1136,11 @@
   },
   {
    "museum": "moma",
-   "venue": "MoMA Design Store Soho",
-   "title": "Modern Mural: Nina Chanel Abney's LOVE NYC",
-   "start": null,
-   "end": null,
-   "note": "Ongoing",
-   "url": "https://www.moma.org/calendar/exhibitions/5870",
-   "hook": "If you love bold color and joyful messages celebrating New York in an unexpected location.",
-   "moods": [
-    "fun",
-    "guests"
-   ],
-   "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjUvMTAvMTAvOTRlcjhldHM0el8yNTM0X01vTUFfRGVzaWduU3RvcmVTb2hvXzA1MV9IaVJlcy5qcGciXSxbInAiLCJjb252ZXJ0IiwiLXF1YWxpdHkgOTAgLXJlc2l6ZSAyMDAweDIwMDBcdTAwM2UiXV0/2534-MoMA_DesignStoreSoho-051-HiRes.jpg?sha=a256c399eecd3c88"
-  },
-  {
-   "museum": "moma",
    "venue": "MoMA",
    "title": "Mondrian Boogie Woogie",
    "start": "2027-03-21",
    "end": "2027-07-31",
-   "note": null,
+   "note": "Member Previews, Mar 18–20",
    "url": "https://www.moma.org/calendar/exhibitions/5916",
    "hook": "Want to experience how jazz rhythms and urban energy transformed abstract art into pure joy?",
    "moods": [
@@ -976,7 +1186,7 @@
    "title": "Odili Donald Odita: Songs from Life",
    "start": null,
    "end": "2027-02-21",
-   "note": "Through Feb 21, 2027; continues Spring 2027",
+   "note": "Through Spring 2027",
    "url": "https://www.moma.org/calendar/exhibitions/5794",
    "hook": "Feeling drawn to vibrant colors and patterns that celebrate joy, community, and lived experience?",
    "moods": [
@@ -1037,7 +1247,7 @@
    "title": "The Modern Window: Sofía Sinibaldi",
    "start": "2026-11-06",
    "end": "2027-10-31",
-   "note": "October 2027",
+   "note": "Through October 2027",
    "url": "https://www.moma.org/calendar/exhibitions/5954",
    "hook": "If you appreciate layered meditations on light, transparency, and the dialogue between interior and exterior.",
    "moods": [
@@ -1045,22 +1255,6 @@
     "deep"
    ],
    "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMTIvMTAvN2k1NDFvMWUxNl9JTjI2MzNfMDAxX0NDQ1JfRnVsbF9zaXplX0pQRUdfTUMuanBnIl0sWyJwIiwiY29udmVydCIsIi1xdWFsaXR5IDkwIC1yZXNpemUgMjAwMHgyMDAwXHUwMDNlIl1d/IN2633_001_CCCR-Full-size-JPEG_MC.jpg?sha=c633f19d5e6f0b65"
-  },
-  {
-   "museum": "moma",
-   "venue": "MoMA",
-   "title": "The Sumptuous Discovery of Gotham a Go-Go",
-   "start": "2025-03-08",
-   "end": null,
-   "note": "Ongoing",
-   "url": "https://www.moma.org/calendar/exhibitions/5797",
-   "hook": "If you love public art celebrating Harlem's cultural resilience painted by community artists.",
-   "moods": [
-    "fun",
-    "guests",
-    "deep"
-   ],
-   "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjUvMDMvMTEvMjZvYmU5YTN5OF8yNTAzMDlfTXVyYWxfMDEuanBnIl0sWyJwIiwiY29udmVydCIsIi1xdWFsaXR5IDkwIC1yZXNpemUgMjAwMHgyMDAwXHUwMDNlIl1d/250309_Mural_01.jpg?sha=506b3f2cf4f3083b"
   },
   {
    "museum": "moma",
@@ -1084,7 +1278,7 @@
    "title": "William H. Johnson: Up North, Down South",
    "start": "2027-09-26",
    "end": "2028-02-06",
-   "note": null,
+   "note": "Member Previews, Sep 23–25",
    "url": "https://www.moma.org/calendar/exhibitions/5963",
    "hook": "If you love art that captures the texture and soul of American life with unflinching vision.",
    "moods": [
@@ -1099,7 +1293,7 @@
    "title": "Yoko Ono: IMAGINE PEACE",
    "start": "2026-09-03",
    "end": null,
-   "note": "Spring 2027",
+   "note": "Through Spring 2027",
    "url": "https://www.moma.org/calendar/exhibitions/5935",
    "hook": "Needing hope and healing? Encounter visions of peace and possibility from a visionary artist.",
    "moods": [
@@ -1108,22 +1302,6 @@
     "guests"
    ],
    "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMTAvMjEvODR3cWRwcG91c19JTjI2MjVBXzAwMV9DQ0NSX0Z1bGxfc2l6ZV9KUUVHX01DLmpwZyJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ/IN2625A_001_CCCR-Full-size-JPEG_MC.jpg?sha=8cbc131e9e385ed2"
-  },
-  {
-   "museum": "whit",
-   "venue": "Whitney",
-   "title": "\"Untitled\" (America)",
-   "start": null,
-   "end": null,
-   "note": null,
-   "url": "https://whitney.org/exhibitions/untitled-america",
-   "hook": "Feeling curious about contemporary perspectives on national identity? This exhibition provokes and illuminates.",
-   "moods": [
-    "deep",
-    "guests",
-    "quiet"
-   ],
-   "image": "https://whitneymedia.org/assets/image/833049/large_WMAA97701_02_251016_GPowell_Whitney_1409_v2_3x2_web.jpg"
   },
   {
    "museum": "whit",
@@ -1315,6 +1493,22 @@
     "quiet"
    ],
    "image": "https://whitneymedia.org/assets/image/833778/large_EXME072%20Evans.jpg"
+  },
+  {
+   "museum": "whit",
+   "venue": "Whitney",
+   "title": "Untitled (America)",
+   "start": null,
+   "end": null,
+   "note": null,
+   "url": "https://whitney.org/exhibitions/untitled-america",
+   "hook": "Feeling curious about contemporary perspectives on national identity? This exhibition provokes and illuminates.",
+   "moods": [
+    "deep",
+    "guests",
+    "quiet"
+   ],
+   "image": "https://whitneymedia.org/assets/image/833049/large_WMAA97701_02_251016_GPowell_Whitney_1409_v2_3x2_web.jpg"
   }
  ]
 }
