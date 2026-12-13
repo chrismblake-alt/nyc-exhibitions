@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T02:38:57.290Z",
+ "updated": "2026-12-13T01:20:54.013Z",
  "museums": {
   "met": "The Met",
   "moma": "MoMA",
@@ -17,7 +17,7 @@
   },
   "moma": {
    "ok": true,
-   "count": 24,
+   "count": 18,
    "via": "ai service",
    "directError": "HTTP 403 from https://www.moma.org/calendar/exhibitions"
   },
@@ -214,16 +214,18 @@
   {
    "museum": "met",
    "venue": "The Met",
-   "title": "Afterlives: Contemporary Art in the Byzantine Crypt",
-   "start": "2026-10-01",
-   "end": "2027-01-10",
+   "title": "Architectures of Chinese Painting",
+   "start": "2027-01-30",
+   "end": "2028-01-02",
    "note": null,
-   "url": "https://www.metmuseum.org/exhibitions/afterlives-contemporary-art-in-the-byzantine-crypt",
-   "hook": "Want to impress your partner with something deep? New art hiding in an old crypt.",
+   "url": "https://www.metmuseum.org/exhibitions/architectures-of-chinese-painting",
+   "hook": "If you love mountains and misty landscapes, Chinese paintings reveal spiritual depth through ink and brushwork.",
    "moods": [
-    "date"
+    "quiet",
+    "deep",
+    "guests"
    ],
-   "image": "https://cdn.sanity.io/images/cctd4ker/production/f262eccdf5ecff8a0cf82f3318e6748c97cc0d1f-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/091dbd1fff4aa6c485d19355c275b0a99b1e057b-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
   },
   {
    "museum": "met",
@@ -774,7 +776,7 @@
    "title": "The American Guitar: A Twentieth-Century Icon",
    "start": "2027-03-21",
    "end": null,
-   "note": "Ongoing",
+   "note": null,
    "url": "https://www.metmuseum.org/exhibitions/the-american-guitar-a-twentieth-century-icon",
    "hook": "If you like a guitar solo that goes on a little too long, you'll love this.",
    "moods": [
@@ -999,37 +1001,6 @@
   {
    "museum": "moma",
    "venue": "MoMA",
-   "title": "Build and Balance like Brancusi",
-   "start": null,
-   "end": "2027-02-17",
-   "note": null,
-   "url": "https://www.moma.org/calendar/exhibitions/5965",
-   "hook": "Bringing kids to explore hands-on principles of sculpture and balance inspired by a modern master.",
-   "moods": [
-    "kids",
-    "fun"
-   ],
-   "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMTIvMDgvMzUwZzF0NzRuXzI2MTEzMF9CdWlsZF9CYWxhbmNlX19saWtlX0JyYW5jdXNpX01vTUFfT25XaGl0ZVdhbGxfMDdfTGFyZ2VfTUMuanBnIl0sWyJwIiwiY29udmVydCIsIi1xdWFsaXR5IDkwIC1yZXNpemUgMjAwMHgyMDAwXHUwMDNlIl1d/261130_Build_Balance_-like_Brancusi_MoMA_OnWhiteWall_07_Large_MC.jpg?sha=8cd3b85edc2af37f"
-  },
-  {
-   "museum": "moma",
-   "venue": "MoMA",
-   "title": "Creativity Lab: Art of the Book",
-   "start": null,
-   "end": "2027-03-14",
-   "note": null,
-   "url": "https://www.moma.org/calendar/exhibitions/5943",
-   "hook": "Want to discover how artists transform books into sculptural experiences and visual poetry?",
-   "moods": [
-    "kids",
-    "fun",
-    "deep"
-   ],
-   "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMDkvMTUvN2dtNWcwYzV3bF95dWNoZW5fZm9yX01vTUFfaW5fYV9kcmVhbV9jb3B5X01DLmpwZyJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ/yuchen-for-MoMA_in-a-dream-copy_MC.jpg?sha=9b5fbe3c675a2e91"
-  },
-  {
-   "museum": "moma",
-   "venue": "MoMA",
    "title": "Eva Hesse: Wild Space, 1957–1970",
    "start": "2027-05-30",
    "end": "2027-09-25",
@@ -1071,37 +1042,6 @@
     "guests"
    ],
    "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMDcvMjQvM3dpY2UyMG55N19DRV9Dcm9wX01PTUFfQklHLmpwZyJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ/CE-Crop-MOMA-BIG.jpg?sha=5a7ba957650a28d6"
-  },
-  {
-   "museum": "moma",
-   "venue": "MoMA",
-   "title": "Hyundai Card First Look: R. Buckminster Fuller",
-   "start": "2026-11-12",
-   "end": null,
-   "note": "Through Spring 2027",
-   "url": "https://www.moma.org/calendar/exhibitions/5956",
-   "hook": "If you're fascinated by visionary thinking and radical approaches to design and human living.",
-   "moods": [
-    "deep",
-    "guests",
-    "quiet"
-   ],
-   "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMTAvMTQvODlwMHZycDN0OF8zXzIwMjVfMTFhX2NfUklDUl9GdWxsX3NpemVfSlBFR19NQy5qcGciXSxbInAiLCJjb252ZXJ0IiwiLXF1YWxpdHkgOTAgLXJlc2l6ZSAyMDAweDIwMDBcdTAwM2UiXV0/3_2025_11a-c_RICR-Full-size-JPEG_MC.jpg?sha=6ff4dcf99e7d1d83"
-  },
-  {
-   "museum": "moma",
-   "venue": "MoMA",
-   "title": "Hyundai Card First Look: Sheree Hovsepian",
-   "start": null,
-   "end": "2026-12-13",
-   "note": "Last chance",
-   "url": "https://www.moma.org/calendar/exhibitions/5908",
-   "hook": "If you appreciate intimate works that blend ceramics, photography, and textile into delicate meditations.",
-   "moods": [
-    "quiet",
-    "deep"
-   ],
-   "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMDQvMTAvNnNwZ2pzOXZmZ18yOTFfMjAyNV9DQ0NSX0Z1bGxfc2l6ZV9KUEVHLmpwZyJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ/291_2025_CCCR-Full-size-JPEG.jpg?sha=1dda6e57daadeb58"
   },
   {
    "museum": "moma",
@@ -1244,21 +1184,6 @@
   {
    "museum": "moma",
    "venue": "MoMA",
-   "title": "The Modern Window: Sofía Sinibaldi",
-   "start": "2026-11-06",
-   "end": "2027-10-31",
-   "note": "Through October 2027",
-   "url": "https://www.moma.org/calendar/exhibitions/5954",
-   "hook": "If you appreciate layered meditations on light, transparency, and the dialogue between interior and exterior.",
-   "moods": [
-    "quiet",
-    "deep"
-   ],
-   "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMTIvMTAvN2k1NDFvMWUxNl9JTjI2MzNfMDAxX0NDQ1JfRnVsbF9zaXplX0pQRUdfTUMuanBnIl0sWyJwIiwiY29udmVydCIsIi1xdWFsaXR5IDkwIC1yZXNpemUgMjAwMHgyMDAwXHUwMDNlIl1d/IN2633_001_CCCR-Full-size-JPEG_MC.jpg?sha=c633f19d5e6f0b65"
-  },
-  {
-   "museum": "moma",
-   "venue": "MoMA",
    "title": "The Surrealist Book: Tomorrow Lives in Mirrors",
    "start": null,
    "end": "2027-01-23",
@@ -1286,22 +1211,6 @@
     "guests"
    ],
    "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMTEvMjAvMjFjNGQ5OXpoel9UUjE0ODU4XzNfQ0NDUl93aGl0ZV9zcGFjZS5qcGciXSxbInAiLCJjb252ZXJ0IiwiLXF1YWxpdHkgOTAgLXJlc2l6ZSAyMDAweDIwMDBcdTAwM2UiXV0/TR14858_3_CCCR-white-space.jpg?sha=6c3ad2c9cf6ded75"
-  },
-  {
-   "museum": "moma",
-   "venue": "MoMA",
-   "title": "Yoko Ono: IMAGINE PEACE",
-   "start": "2026-09-03",
-   "end": null,
-   "note": "Through Spring 2027",
-   "url": "https://www.moma.org/calendar/exhibitions/5935",
-   "hook": "Needing hope and healing? Encounter visions of peace and possibility from a visionary artist.",
-   "moods": [
-    "deep",
-    "quiet",
-    "guests"
-   ],
-   "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMTAvMjEvODR3cWRwcG91c19JTjI2MjVBXzAwMV9DQ0NSX0Z1bGxfc2l6ZV9KUUVHX01DLmpwZyJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ/IN2625A_001_CCCR-Full-size-JPEG_MC.jpg?sha=8cbc131e9e385ed2"
   },
   {
    "museum": "whit",
