@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:20:54.013Z",
+ "updated": "2026-12-14T01:09:18.214Z",
  "museums": {
   "met": "The Met",
   "moma": "MoMA",
@@ -11,7 +11,7 @@
  "status": {
   "met": {
    "ok": true,
-   "count": 52,
+   "count": 53,
    "via": "ai service",
    "directError": "HTTP 429 from https://www.metmuseum.org/exhibitions"
   },
@@ -210,6 +210,22 @@
     "guests"
    ],
    "image": "https://cdn.sanity.io/images/cctd4ker/production/457e21ecef5f90155d38fd48e9318d766da35c1c-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
+   "museum": "met",
+   "venue": "The Met",
+   "title": "Afterlives: Contemporary Art in the Byzantine Crypt",
+   "start": null,
+   "end": "2027-01-10",
+   "note": null,
+   "url": "https://www.metmuseum.org/exhibitions/afterlives-contemporary-art-in-the-byzantine-crypt",
+   "hook": "Want art in unexpected places? Contemporary work in an ancient crypt creates powerful resonance.",
+   "moods": [
+    "deep",
+    "quiet",
+    "guests"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/f262eccdf5ecff8a0cf82f3318e6748c97cc0d1f-5120x2880.jpg?w=640&q=70&fit=clip&auto=format"
   },
   {
    "museum": "met",
@@ -973,7 +989,7 @@
    "title": "Bold Is Better: '80s and '90s Design",
    "start": "2027-01-17",
    "end": "2027-05-22",
-   "note": "Member Previews, Jan 14–16",
+   "note": null,
    "url": "https://www.moma.org/calendar/exhibitions/5944",
    "hook": "If you love the audacity of neon, asymmetry, and unapologetic maximalism from design's most fearless era.",
    "moods": [
@@ -1080,7 +1096,7 @@
    "title": "Mondrian Boogie Woogie",
    "start": "2027-03-21",
    "end": "2027-07-31",
-   "note": "Member Previews, Mar 18–20",
+   "note": null,
    "url": "https://www.moma.org/calendar/exhibitions/5916",
    "hook": "Want to experience how jazz rhythms and urban energy transformed abstract art into pure joy?",
    "moods": [
@@ -1203,7 +1219,7 @@
    "title": "William H. Johnson: Up North, Down South",
    "start": "2027-09-26",
    "end": "2028-02-06",
-   "note": "Member Previews, Sep 23–25",
+   "note": null,
    "url": "https://www.moma.org/calendar/exhibitions/5963",
    "hook": "If you love art that captures the texture and soul of American life with unflinching vision.",
    "moods": [
