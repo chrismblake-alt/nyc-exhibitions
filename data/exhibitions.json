@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:34:07.726Z",
+ "updated": "2026-12-17T15:56:48.653Z",
  "museums": {
   "met": "The Met",
   "moma": "MoMA",
@@ -17,7 +17,7 @@
   },
   "moma": {
    "ok": true,
-   "count": 18,
+   "count": 23,
    "via": "ai service",
    "directError": "HTTP 403 from https://www.moma.org/calendar/exhibitions"
   },
@@ -28,7 +28,7 @@
   },
   "whit": {
    "ok": true,
-   "count": 12,
+   "count": 14,
    "via": "direct"
   },
   "frick": {
@@ -383,7 +383,7 @@
    "venue": "The Met",
    "title": "Christmas Tree and Neapolitan Baroque Crèche",
    "start": "2026-11-01",
-   "end": "2027-01-06",
+   "end": "2027-01-05",
    "note": null,
    "url": "https://www.metmuseum.org/exhibitions/christmas-tree-and-neapolitan-baroque-creche-2026",
    "hook": "Feeling festive? Experience holiday magic through towering trees and intricate nativity scenes.",
@@ -475,7 +475,7 @@
    "title": "Decorative Arts in China, 1000 to the Present",
    "start": "2026-07-25",
    "end": null,
-   "note": "Ongoing",
+   "note": "July 25, 2026–Ongoing",
    "url": "https://www.metmuseum.org/exhibitions/decorative-arts-in-china-1000-to-the-present",
    "hook": "If you're enchanted by functional beauty, discover how Chinese artisans elevated daily objects to fine art.",
    "moods": [
@@ -808,7 +808,7 @@
    "title": "The American Guitar: A Twentieth-Century Icon",
    "start": "2027-03-21",
    "end": null,
-   "note": null,
+   "note": "March 21, 2027-Ongoing",
    "url": "https://www.metmuseum.org/exhibitions/the-american-guitar-a-twentieth-century-icon",
    "hook": "If you like a guitar solo that goes on a little too long, you'll love this.",
    "moods": [
@@ -973,7 +973,7 @@
    "title": "Ana Mendieta: A Retrospective",
    "start": "2027-12-12",
    "end": "2028-04-15",
-   "note": null,
+   "note": "Dec 12, 2027–Apr 15, 2028",
    "url": "https://www.moma.org/calendar/exhibitions/5964",
    "hook": "Need to encounter transformative performance and earth art exploring the body, land, and ancestral memory?",
    "moods": [
@@ -989,7 +989,7 @@
    "title": "Architects of Liberation: Modernism in Western Africa",
    "start": null,
    "end": "2027-01-02",
-   "note": "Member Last Look, Jan 3",
+   "note": "Through Jan 2, 2027",
    "url": "https://www.moma.org/calendar/exhibitions/5906",
    "hook": "Want to discover how newly liberated African nations shaped their futures through bold modern architecture?",
    "moods": [
@@ -1005,7 +1005,7 @@
    "title": "Bold Is Better: 80s and 90s Design",
    "start": "2027-01-17",
    "end": "2027-05-22",
-   "note": "Member Previews, Jan 14–16",
+   "note": "Jan 17–May 22, 2027",
    "url": "https://www.moma.org/calendar/exhibitions/5944",
    "hook": "If you love the audacity of neon, asymmetry, and unapologetic maximalism from design's most fearless era.",
    "moods": [
@@ -1020,7 +1020,7 @@
    "title": "Brancusi: The Artist and His Studio",
    "start": null,
    "end": "2027-02-27",
-   "note": null,
+   "note": "Through Feb 27, 2027",
    "url": "https://www.moma.org/calendar/exhibitions/5910",
    "hook": "If you love discovering how sculptors think through form, witness a master's decades of studio innovation.",
    "moods": [
@@ -1033,10 +1033,42 @@
   {
    "museum": "moma",
    "venue": "MoMA",
+   "title": "Build and Balance like Brancusi",
+   "start": null,
+   "end": "2027-02-17",
+   "note": "Through Feb 17, 2027",
+   "url": "https://www.moma.org/calendar/exhibitions/5965",
+   "hook": "Bringing kids to learn sculpture through hands-on creative play and balance.",
+   "moods": [
+    "kids",
+    "fun",
+    "quiet"
+   ],
+   "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMTIvMDgvMzUwZzF0NzRuXzI2MTEzMF9CdWlsZF9CYWxhbmNlX19saWtlX0JyYW5jdXNpX01vTUFfT25XaGl0ZVdhbGxfMDdfTGFyZ2VfTUMuanBnIl0sWyJwIiwiY29udmVydCIsIi1xdWFsaXR5IDkwIC1yZXNpemUgMjAwMHgyMDAwXHUwMDNlIl1d/261130_Build_Balance_-like_Brancusi_MoMA_OnWhiteWall_07_Large_MC.jpg?sha=8cd3b85edc2af37f"
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
+   "title": "Creativity Lab: Art of the Book",
+   "start": null,
+   "end": "2027-03-14",
+   "note": "Through Mar 14, 2027",
+   "url": "https://www.moma.org/calendar/exhibitions/5943",
+   "hook": "Want to explore the intersection of art, design, and storytelling in book form?",
+   "moods": [
+    "kids",
+    "quiet",
+    "deep"
+   ],
+   "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMDkvMTUvN2dtNWcwYzV3bF95dWNoZW5fZm9yX01vTUFfaW5fYV9kcmVhbV9jb3B5X01DLmpwZyJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ/yuchen-for-MoMA_in-a-dream-copy_MC.jpg?sha=9b5fbe3c675a2e91"
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
    "title": "Eva Hesse: Wild Space, 1957–1970",
    "start": "2027-05-30",
    "end": "2027-09-25",
-   "note": null,
+   "note": "May 30–Sep 25, 2027",
    "url": "https://www.moma.org/calendar/exhibitions/5951",
    "hook": "Wanting to witness how an artist broke free from rigid geometry into intuitive, organic abstraction?",
    "moods": [
@@ -1051,7 +1083,7 @@
    "title": "Freedom and Futures: Emancipatory Art in Africa, 1956–1982",
    "start": "2027-05-03",
    "end": "2027-08-14",
-   "note": null,
+   "note": "May 3–Aug 14, 2027",
    "url": "https://www.moma.org/calendar/exhibitions/5958",
    "hook": "If you seek powerful visions of liberation and hope captured by African artists reimagining their continent.",
    "moods": [
@@ -1066,7 +1098,7 @@
    "title": "Full Disclosure: The Edge of Information Design",
    "start": null,
    "end": "2027-06-13",
-   "note": null,
+   "note": "Through Jun 13, 2027",
    "url": "https://www.moma.org/calendar/exhibitions/5926",
    "hook": "Want to understand how design reveals—or conceals—the technology shaping our world?",
    "moods": [
@@ -1078,10 +1110,26 @@
   {
    "museum": "moma",
    "venue": "MoMA",
+   "title": "Hyundai Card First Look: R. Buckminster Fuller",
+   "start": null,
+   "end": null,
+   "note": "Nov 12, 2026–Spring 2027",
+   "url": "https://www.moma.org/calendar/exhibitions/5956",
+   "hook": "If you like visionary design thinking that reimagines how we can live on Earth.",
+   "moods": [
+    "deep",
+    "guests",
+    "quiet"
+   ],
+   "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMTAvMTQvODlwMHZycDN0OF8zXzIwMjVfMTFhX2NfUklDUl9GdWxsX3NpemVfSlBFR19NQy5qcGciXSxbInAiLCJjb252ZXJ0IiwiLXF1YWxpdHkgOTAgLXJlc2l6ZSAyMDAweDIwMDBcdTAwM2UiXV0/3_2025_11a-c_RICR-Full-size-JPEG_MC.jpg?sha=6ff4dcf99e7d1d83"
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
    "title": "It's Alive! A Century of Animation from the Collection",
    "start": "2026-08-01",
    "end": "2027-07-31",
-   "note": "Through Summer 2027",
+   "note": "Aug 1, 2026–Summer 2027",
    "url": "https://www.moma.org/calendar/exhibitions/5920",
    "hook": "Feeling nostalgic and playful? Journey through a century of moving drawings and cel-based magic.",
    "moods": [
@@ -1097,7 +1145,7 @@
    "title": "Jakob Kudsk Steensen: Wetland",
    "start": null,
    "end": "2027-03-07",
-   "note": null,
+   "note": "Through Mar 7, 2027",
    "url": "https://www.moma.org/calendar/exhibitions/5936",
    "hook": "Need a contemplative encounter with an ecosystem brought to life through real-time digital simulation?",
    "moods": [
@@ -1112,7 +1160,7 @@
    "title": "Mondrian Boogie Woogie",
    "start": "2027-03-21",
    "end": "2027-07-31",
-   "note": "Member Previews, Mar 18–20",
+   "note": "Mar 21–Jul 31, 2027",
    "url": "https://www.moma.org/calendar/exhibitions/5916",
    "hook": "Want to experience how jazz rhythms and urban energy transformed abstract art into pure joy?",
    "moods": [
@@ -1128,7 +1176,7 @@
    "title": "Na Mira: NO SMOKING",
    "start": null,
    "end": "2027-02-15",
-   "note": null,
+   "note": "Through Feb 15, 2027",
    "url": "https://www.moma.org/calendar/exhibitions/5869",
    "hook": "If you appreciate bold statements and unconventional expressions of resistance and freedom.",
    "moods": [
@@ -1143,7 +1191,7 @@
    "title": "Nilima Sheikh: Fractured Skies",
    "start": null,
    "end": "2027-06-13",
-   "note": null,
+   "note": "Through Jun 13, 2027",
    "url": "https://www.moma.org/calendar/exhibitions/5932",
    "hook": "If you appreciate how painting can capture both personal memory and collective displacement.",
    "moods": [
@@ -1174,7 +1222,7 @@
    "title": "Philip Guston: In the Studio",
    "start": null,
    "end": "2027-02-07",
-   "note": null,
+   "note": "Through Feb 7, 2027",
    "url": "https://www.moma.org/calendar/exhibitions/5962",
    "hook": "Wanting to witness an artist's raw creative process captured on canvas with unflinching honesty?",
    "moods": [
@@ -1189,7 +1237,7 @@
    "title": "Pierre Huyghe: UUmwelt",
    "start": null,
    "end": "2027-01-24",
-   "note": null,
+   "note": "Through Jan 24, 2027",
    "url": "https://www.moma.org/calendar/exhibitions/5912",
    "hook": "Need an immersive experience where art, technology, and nature blur into something entirely new?",
    "moods": [
@@ -1204,7 +1252,7 @@
    "title": "Taking Back Our Space: Photographic Perspectives",
    "start": null,
    "end": "2027-05-01",
-   "note": null,
+   "note": "Through May 1, 2027",
    "url": "https://www.moma.org/calendar/exhibitions/5678",
    "hook": "Bringing awareness to how bodies move through space: a groundbreaking exploration of gender and power.",
    "moods": [
@@ -1216,10 +1264,26 @@
   {
    "museum": "moma",
    "venue": "MoMA",
+   "title": "The Modern Window: Sofía Sinibaldi",
+   "start": "2026-11-06",
+   "end": "2027-10-01",
+   "note": "Nov 6, 2026–October 2027",
+   "url": "https://www.moma.org/calendar/exhibitions/5954",
+   "hook": "Want to see how contemporary art plays with window frames and domestic perspectives?",
+   "moods": [
+    "quiet",
+    "deep",
+    "fun"
+   ],
+   "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMTIvMTAvN2k1NDFvMWUxNl9JTjI2MzNfMDAxX0NDQ1JfRnVsbF9zaXplX0pQRUdfTUMuanBnIl0sWyJwIiwiY29udmVydCIsIi1xdWFsaXR5IDkwIC1yZXNpemUgMjAwMHgyMDAwXHUwMDNlIl1d/IN2633_001_CCCR-Full-size-JPEG_MC.jpg?sha=c633f19d5e6f0b65"
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
    "title": "The Surrealist Book: Tomorrow Lives in Mirrors",
    "start": null,
    "end": "2027-01-23",
-   "note": null,
+   "note": "Through Jan 23, 2027",
    "url": "https://www.moma.org/calendar/exhibitions/5918",
    "hook": "If you like falling into dreams made tangible, explore books bound with glass and poems merged with photographs.",
    "moods": [
@@ -1235,7 +1299,7 @@
    "title": "William H. Johnson: Up North, Down South",
    "start": "2027-09-26",
    "end": "2028-02-06",
-   "note": "Member Previews, Sep 23–25",
+   "note": "Sep 26, 2027–Feb 6, 2028",
    "url": "https://www.moma.org/calendar/exhibitions/5963",
    "hook": "If you love art that captures the texture and soul of American life with unflinching vision.",
    "moods": [
@@ -1245,20 +1309,20 @@
    "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMTEvMjAvMjFjNGQ5OXpoel9UUjE0ODU4XzNfQ0NDUl93aGl0ZV9zcGFjZS5qcGciXSxbInAiLCJjb252ZXJ0IiwiLXF1YWxpdHkgOTAgLXJlc2l6ZSAyMDAweDIwMDBcdTAwM2UiXV0/TR14858_3_CCCR-white-space.jpg?sha=6c3ad2c9cf6ded75"
   },
   {
-   "museum": "whit",
-   "venue": "Whitney",
-   "title": "\"Untitled\" (America)",
-   "start": null,
+   "museum": "moma",
+   "venue": "MoMA",
+   "title": "Yoko Ono: IMAGINE PEACE",
+   "start": "2026-09-03",
    "end": null,
-   "note": null,
-   "url": "https://whitney.org/exhibitions/untitled-america",
-   "hook": "Feeling curious about contemporary perspectives on national identity? This exhibition provokes and illuminates.",
+   "note": "Sep 3, 2026—Spring 2027",
+   "url": "https://www.moma.org/calendar/exhibitions/5935",
+   "hook": "If you like art that merges personal reflection with global messages of peace and hope.",
    "moods": [
-    "deep",
     "guests",
+    "deep",
     "quiet"
    ],
-   "image": "https://whitneymedia.org/assets/image/833049/large_WMAA97701_02_251016_GPowell_Whitney_1409_v2_3x2_web.jpg"
+   "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMTAvMjEvODR3cWRwcG91c19JTjI2MjVBXzAwMV9DQ0NSX0Z1bGxfc2l6ZV9KUEVHX01DLmpwZyJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ/IN2625A_001_CCCR-Full-size-JPEG_MC.jpg?sha=8cbc131e9e385ed2"
   },
   {
    "museum": "whit",
@@ -1320,6 +1384,22 @@
   {
    "museum": "whit",
    "venue": "Whitney",
+   "title": "David Hammons: Day's End",
+   "start": null,
+   "end": null,
+   "note": null,
+   "url": "https://whitney.org/exhibitions/david-hammons-days-end",
+   "hook": "If you appreciate site-specific works that transform public space into contemplative experience, discover this.",
+   "moods": [
+    "quiet",
+    "deep",
+    "guests"
+   ],
+   "image": "https://whitneymedia.org/assets/image/826450/large_2021_05_25_Day_s_End_2086.jpg"
+  },
+  {
+   "museum": "whit",
+   "venue": "Whitney",
    "title": "Dyani White Hawk: Nourish",
    "start": null,
    "end": null,
@@ -1360,6 +1440,22 @@
     "deep"
    ],
    "image": "https://whitneymedia.org/assets/image/833841/large_WMAA37759_94_47_cropped_web.jpg"
+  },
+  {
+   "museum": "whit",
+   "venue": "Whitney",
+   "title": "Rashid Johnson: New Poetry",
+   "start": null,
+   "end": null,
+   "note": null,
+   "url": "https://whitney.org/exhibitions/rashid-johnson-new-poetry",
+   "hook": "Need art that speaks in visual poetry about identity and belonging? Johnson's public work awaits.",
+   "moods": [
+    "deep",
+    "quiet",
+    "guests"
+   ],
+   "image": "https://whitneymedia.org/assets/image/829633/large_231023_14-34-58_R5_18035-Edit-_1_.jpg"
   },
   {
    "museum": "whit",
@@ -1420,6 +1516,22 @@
     "quiet"
    ],
    "image": "https://whitneymedia.org/assets/image/833778/large_EXME072%20Evans.jpg"
+  },
+  {
+   "museum": "whit",
+   "venue": "Whitney",
+   "title": "Untitled (America)",
+   "start": null,
+   "end": null,
+   "note": null,
+   "url": "https://whitney.org/exhibitions/untitled-america",
+   "hook": "Feeling curious about contemporary perspectives on national identity? This exhibition provokes and illuminates.",
+   "moods": [
+    "deep",
+    "guests",
+    "quiet"
+   ],
+   "image": "https://whitneymedia.org/assets/image/833049/large_WMAA97701_02_251016_GPowell_Whitney_1409_v2_3x2_web.jpg"
   }
  ]
 }
