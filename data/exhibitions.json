@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:54:47.352Z",
+ "updated": "2026-12-19T15:07:01.191Z",
  "museums": {
   "met": "The Met",
   "moma": "MoMA",
@@ -11,13 +11,13 @@
  "status": {
   "met": {
    "ok": true,
-   "count": 53,
+   "count": 54,
    "via": "ai service",
    "directError": "HTTP 429 from https://www.metmuseum.org/exhibitions"
   },
   "moma": {
    "ok": true,
-   "count": 24,
+   "count": 27,
    "via": "ai service",
    "directError": "HTTP 403 from https://www.moma.org/calendar/exhibitions"
   },
@@ -155,7 +155,7 @@
   {
    "museum": "gug",
    "venue": "Guggenheim",
-   "title": "Taryn Simon | Father Country I Do Love You",
+   "title": "TARYN SIMON FATHER COUNTRY I DO LOVE YOU",
    "start": "2026-09-18",
    "end": "2027-03-14",
    "note": null,
@@ -246,6 +246,22 @@
   {
    "museum": "met",
    "venue": "The Met",
+   "title": "Alexandria: Jewel of the Mediterranean",
+   "start": "2027-02-16",
+   "end": "2029-01-07",
+   "note": null,
+   "url": "https://www.metmuseum.org/exhibitions/alexandria-jewel-of-the-mediterranean",
+   "hook": "Want to discover a legendary ancient city? Treasures from Egypt and the Mediterranean converge.",
+   "moods": [
+    "guests",
+    "deep",
+    "quiet"
+   ],
+   "image": "https://cdn.sanity.io/images/cctd4ker/production/74c2661ccd38e3cc2d95dafc2d0292e50d243cc8-10667x6000.jpg?w=640&q=70&fit=clip&auto=format"
+  },
+  {
+   "museum": "met",
+   "venue": "The Met",
    "title": "Architectures of Chinese Painting",
    "start": "2027-01-30",
    "end": "2028-01-02",
@@ -324,7 +340,7 @@
    "venue": "The Met",
    "title": "Baseball Cards from the Collection of Jefferson R. Burdick",
    "start": "2027-01-07",
-   "end": "2027-05-01",
+   "end": "2027-05-31",
    "note": "Reopens–Spring 2027",
    "url": "https://www.metmuseum.org/exhibitions/baseball-cards-from-the-collection-of-jefferson-r-burdick-2025",
    "hook": "Bringing a baseball-loving friend or family member? Vintage cards capture the wit and charisma of American pastime heroes.",
@@ -808,7 +824,7 @@
    "title": "The American Guitar: A Twentieth-Century Icon",
    "start": "2027-03-21",
    "end": null,
-   "note": "Ongoing",
+   "note": null,
    "url": "https://www.metmuseum.org/exhibitions/the-american-guitar-a-twentieth-century-icon",
    "hook": "If you like a guitar solo that goes on a little too long, you'll love this.",
    "moods": [
@@ -1002,10 +1018,25 @@
   {
    "museum": "moma",
    "venue": "MoMA",
-   "title": "Bold Is Better: '80s and '90s Design",
+   "title": "Art Lab: Imagination",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.moma.org/calendar/exhibitions/5942",
+   "hook": "Bringing kids? This lab sparks creative play and imagination with art materials daily.",
+   "moods": [
+    "kids",
+    "fun"
+   ],
+   "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMTIvMDEvM2o1Y3hzazc0eV8yNjExMTRfRmFtaWxpZXNfTW9NQV8xNjVfTGFyZ2UuanBnIl0sWyJwIiwiY29udmVydCIsIi1xdWFsaXR5IDkwIC1yZXNpemUgMjAwMHgyMDAwXHUwMDNlIl1d/261114_Families_MoMA_165_Large.jpg?sha=1015a3a33fdfa37d"
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
+   "title": "Bold Is Better: 80s and 90s Design",
    "start": "2027-01-17",
    "end": "2027-05-22",
-   "note": "Member Previews, Jan 14–16",
+   "note": null,
    "url": "https://www.moma.org/calendar/exhibitions/5944",
    "hook": "If you love the audacity of neon, asymmetry, and unapologetic maximalism from design's most fearless era.",
    "moods": [
@@ -1172,11 +1203,26 @@
   },
   {
    "museum": "moma",
+   "venue": "MoMA Design Store Soho",
+   "title": "Modern Mural: Nina Chanel Abney's LOVE NYC",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.moma.org/calendar/exhibitions/5870",
+   "hook": "Want to see vibrant, joyful art celebrating New York's energy and diversity?",
+   "moods": [
+    "fun",
+    "guests"
+   ],
+   "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjUvMTAvMTAvOTRlcjhldHM0el8yNTM0X01vTUFfRGVzaWduU3RvcmVTb2hvXzA1MV9IaVJlcy5qcGciXSxbInAiLCJjb252ZXJ0IiwiLXF1YWxpdHkgOTAgLXJlc2l6ZSAyMDAweDIwMDBcdTAwM2UiXV0/2534-MoMA_DesignStoreSoho-051-HiRes.jpg?sha=a256c399eecd3c88"
+  },
+  {
+   "museum": "moma",
    "venue": "MoMA",
    "title": "Mondrian Boogie Woogie",
    "start": "2027-03-21",
    "end": "2027-07-31",
-   "note": "Member Previews, Mar 18–20",
+   "note": null,
    "url": "https://www.moma.org/calendar/exhibitions/5916",
    "hook": "Want to experience how jazz rhythms and urban energy transformed abstract art into pure joy?",
    "moods": [
@@ -1296,6 +1342,21 @@
   {
    "museum": "moma",
    "venue": "MoMA",
+   "title": "The Sumptuous Discovery of Gotham a Go-Go",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.moma.org/calendar/exhibitions/5797",
+   "hook": "Want community art celebrating Harlem's vibrant culture and style?",
+   "moods": [
+    "fun",
+    "guests"
+   ],
+   "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjUvMDMvMTEvMjZvYmU5YTN5OF8yNTAzMDlfTXVyYWxfMDEuanBnIl0sWyJwIiwiY29udmVydCIsIi1xdWFsaXR5IDkwIC1yZXNpemUgMjAwMHgyMDAwXHUwMDNlIl1d/250309_Mural_01.jpg?sha=506b3f2cf4f3083b"
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
    "title": "The Surrealist Book: Tomorrow Lives in Mirrors",
    "start": null,
    "end": "2027-01-23",
@@ -1315,7 +1376,7 @@
    "title": "William H. Johnson: Up North, Down South",
    "start": "2027-09-26",
    "end": "2028-02-06",
-   "note": "Member Previews, Sep 23–25",
+   "note": null,
    "url": "https://www.moma.org/calendar/exhibitions/5963",
    "hook": "If you love art that captures the texture and soul of American life with unflinching vision.",
    "moods": [
