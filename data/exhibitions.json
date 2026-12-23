@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:00:13.826Z",
+ "updated": "2026-12-23T16:48:09.156Z",
  "museums": {
   "met": "The Met",
   "moma": "MoMA",
@@ -17,7 +17,7 @@
   },
   "moma": {
    "ok": true,
-   "count": 18,
+   "count": 27,
    "via": "ai service",
    "directError": "HTTP 403 from https://www.moma.org/calendar/exhibitions"
   },
@@ -840,7 +840,7 @@
    "title": "The American Guitar: A Twentieth-Century Icon",
    "start": "2027-03-21",
    "end": null,
-   "note": "Ongoing",
+   "note": null,
    "url": "https://www.metmuseum.org/exhibitions/the-american-guitar-a-twentieth-century-icon",
    "hook": "If you like a guitar solo that goes on a little too long, you'll love this.",
    "moods": [
@@ -1021,7 +1021,7 @@
    "title": "Architects of Liberation: Modernism in Western Africa",
    "start": null,
    "end": "2027-01-02",
-   "note": "Member Last Look, Jan 3",
+   "note": null,
    "url": "https://www.moma.org/calendar/exhibitions/5906",
    "hook": "Want to discover how newly liberated African nations shaped their futures through bold modern architecture?",
    "moods": [
@@ -1034,7 +1034,22 @@
   {
    "museum": "moma",
    "venue": "MoMA",
-   "title": "Bold Is Better: 80s and 90s Design",
+   "title": "Art Lab: Imagination",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.moma.org/calendar/exhibitions/5942",
+   "hook": "Bringing curious kids? Recycled materials transform into creature-making magic where imagination is the only limit.",
+   "moods": [
+    "kids",
+    "fun"
+   ],
+   "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMTIvMDEvM2o1Y3hzazc0eV8yNjExMTRfRmFtaWxpZXNfTW9NQV8xNjVfTGFyZ2UuanBnIl0sWyJwIiwiY29udmVydCIsIi1xdWFsaXR5IDkwIC1yZXNpemUgMjAwMHgyMDAwXHUwMDNlIl1d/261114_Families_MoMA_165_Large.jpg?sha=1015a3a33fdfa37d"
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
+   "title": "Bold Is Better: '80s and '90s Design",
    "start": "2027-01-17",
    "end": "2027-05-22",
    "note": null,
@@ -1065,7 +1080,37 @@
   {
    "museum": "moma",
    "venue": "MoMA",
-   "title": "Eva Hesse: Wild Space, 1957-1970",
+   "title": "Build and Balance like Brancusi",
+   "start": null,
+   "end": "2027-02-17",
+   "note": null,
+   "url": "https://www.moma.org/calendar/exhibitions/5965",
+   "hook": "Bringing kids to explore balance and form? This interactive installation lets young builders channel Brancusi's geometric poetry.",
+   "moods": [
+    "kids",
+    "fun"
+   ],
+   "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMTIvMDgvMzUwZzF0NzRuXzI2MTEzMF9CdWlsZF9CYWxhbmNlX19saWtlX0JyYW5jdXNpX01vTUFfT25XaGl0ZVdhbGxfMDdfTGFyZ2VfTUMuanBnIl0sWyJwIiwiY29udmVydCIsIi1xdWFsaXR5IDkwIC1yZXNpemUgMjAwMHgyMDAwXHUwMDNlIl1d/261130_Build_Balance_-like_Brancusi_MoMA_OnWhiteWall_07_Large_MC.jpg?sha=8cd3b85edc2af37f"
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
+   "title": "Creativity Lab: Art of the Book",
+   "start": null,
+   "end": "2027-03-14",
+   "note": null,
+   "url": "https://www.moma.org/calendar/exhibitions/5943",
+   "hook": "Want to discover how artists transform pages into art? Watch books become portals of image, text, and boundless creativity.",
+   "moods": [
+    "deep",
+    "kids"
+   ],
+   "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMDkvMTUvN2dtNWcwYzV3bF95dWNoZW5fZm9yX01vTUFfaW5fYV9kcmVhbV9jb3B5X01DLmpwZyJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ/yuchen-for-MoMA_in-a-dream-copy_MC.jpg?sha=9b5fbe3c675a2e91"
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
+   "title": "Eva Hesse: Wild Space, 1957–1970",
    "start": "2027-05-30",
    "end": "2027-09-25",
    "note": null,
@@ -1080,7 +1125,7 @@
   {
    "museum": "moma",
    "venue": "MoMA",
-   "title": "Freedom and Futures: Emancipatory Art in Africa, 1956-1982",
+   "title": "Freedom and Futures: Emancipatory Art in Africa, 1956–1982",
    "start": "2027-05-03",
    "end": "2027-08-14",
    "note": null,
@@ -1106,6 +1151,36 @@
     "guests"
    ],
    "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMDcvMjQvM3dpY2UyMG55N19DRV9Dcm9wX01PTUFfQklHLmpwZyJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ/CE-Crop-MOMA-BIG.jpg?sha=5a7ba957650a28d6"
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
+   "title": "Hyundai Card First Look: R. Buckminster Fuller",
+   "start": "2026-11-12",
+   "end": null,
+   "note": "Through Spring 2027",
+   "url": "https://www.moma.org/calendar/exhibitions/5956",
+   "hook": "If you like utopian visions of domes and buckyballs, Fuller's inventions propose a world designed for abundance.",
+   "moods": [
+    "deep",
+    "guests"
+   ],
+   "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMDAvMDAvMDAwMDAwMDAwMF9idWNrbWluc3Rlcl9mdWxsZXIuanBnIl0sWyJwIiwiY29udmVydCIsIi1xdWFsaXR5IDkwIC1yZXNpemUgMjAwMHg2NjdeIC1ncmF2aXR5IENlbnRlciAtY3JvcCAyMDAweDY2NyswKzAiXV0/buckminster_fuller.jpg?sha=d00d00d00d00d00d"
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
+   "title": "Hyundai Card First Look: Robert Pruitt",
+   "start": "2026-12-18",
+   "end": null,
+   "note": "Through Spring 2027",
+   "url": "https://www.moma.org/calendar/exhibitions/5955",
+   "hook": "Want to explore identity and ancestry? Pruitt's charcoal and mixed media weave personal and collective histories into contemplation.",
+   "moods": [
+    "deep",
+    "blue"
+   ],
+   "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMDAvMDAvMDAwMDAwMDAwMF9wcnVpdHQuanBnIl0sWyJwIiwiY29udmVydCIsIi1xdWFsaXR5IDkwIC1yZXNpemUgMjAwMHg2NjdeIC1ncmF2aXR5IENlbnRlciAtY3JvcCAyMDAweDY2NyswKzAiXV0/pruitt.jpg?sha=d00d00d00d00d00d"
   },
   {
    "museum": "moma",
@@ -1137,6 +1212,21 @@
     "deep"
    ],
    "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMDgvMjAvNmh6emFzdTJ4N19IaWdocmVzU2NyZWVuc2hvdDAwMTExX1dlYnBhZ2VfSW1hZ2UuanBnIl0sWyJwIiwiY29udmVydCIsIi1xdWFsaXR5IDkwIC1yZXNpemUgMjAwMHgyMDAwXHUwMDNlIl1d/HighresScreenshot00111_Webpage-Image.jpg?sha=c0cf9c77b290dfae"
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA Design Store Soho",
+   "title": "Modern Mural: Nina Chanel Abney's LOVE NYC",
+   "start": null,
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.moma.org/calendar/exhibitions/5870",
+   "hook": "Feeling the energy of the city? Abney's bold LOVE NYC mural radiates joy and urban pride at every glance.",
+   "moods": [
+    "fun",
+    "guests"
+   ],
+   "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjUvMTAvMTAvOTRlcjhldHM0el8yNTM0X01vTUFfRGVzaWduU3RvcmVTb2hvXzA1MV9IaVJlcy5qcGciXSxbInAiLCJjb252ZXJ0IiwiLXF1YWxpdHkgOTAgLXJlc2l6ZSAyMDAweDIwMDBcdTAwM2UiXV0/2534-MoMA_DesignStoreSoho-051-HiRes.jpg?sha=a256c399eecd3c88"
   },
   {
    "museum": "moma",
@@ -1248,6 +1338,36 @@
   {
    "museum": "moma",
    "venue": "MoMA",
+   "title": "The Modern Window: Sofía Sinibaldi",
+   "start": "2026-11-06",
+   "end": "2027-10-01",
+   "note": null,
+   "url": "https://www.moma.org/calendar/exhibitions/5954",
+   "hook": "If you like art that plays with perspective and light, Sinibaldi's window views blur reality and imagination.",
+   "moods": [
+    "quiet",
+    "deep"
+   ],
+   "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMTIvMTAvN2k1NDFvMWUxNl9JTjI2MzNfMDAxX0NDQ1JfRnVsbF9zaXplX0pQRUdfTUMuanBnIl0sWyJwIiwiY29udmVydCIsIi1xdWFsaXR5IDkwIC1yZXNpemUgMjAwMHgyMDAwXHUwMDNlIl1d/IN2633_001_CCCR-Full-size-JPEG_MC.jpg?sha=c633f19d5e6f0b65"
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
+   "title": "The Sumptuous Discovery of Gotham a Go-Go",
+   "start": "2025-03-08",
+   "end": null,
+   "note": "Ongoing",
+   "url": "https://www.moma.org/calendar/exhibitions/5797",
+   "hook": "Feeling the energy of Harlem and street art? A community mural celebrates the rhythm and soul of Gotham's urban landscape.",
+   "moods": [
+    "fun",
+    "guests"
+   ],
+   "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjUvMDMvMTEvMjZvYmU5YTN5OF8yNTAzMDlfTXVyYWxfMDEuanBnIl0sWyJwIiwiY29udmVydCIsIi1xdWFsaXR5IDkwIC1yZXNpemUgMjAwMHgyMDAwXHUwMDNlIl1d/250309_Mural_01.jpg?sha=506b3f2cf4f3083b"
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
    "title": "The Surrealist Book: Tomorrow Lives in Mirrors",
    "start": null,
    "end": "2027-01-23",
@@ -1275,6 +1395,22 @@
     "guests"
    ],
    "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMTEvMjAvMjFjNGQ5OXpoel9UUjE0ODU4XzNfQ0NDUl93aGl0ZV9zcGFjZS5qcGciXSxbInAiLCJjb252ZXJ0IiwiLXF1YWxpdHkgOTAgLXJlc2l6ZSAyMDAweDIwMDBcdTAwM2UiXV0/TR14858_3_CCCR-white-space.jpg?sha=6c3ad2c9cf6ded75"
+  },
+  {
+   "museum": "moma",
+   "venue": "MoMA",
+   "title": "Yoko Ono: IMAGINE PEACE",
+   "start": "2026-09-03",
+   "end": null,
+   "note": "Through Spring 2027",
+   "url": "https://www.moma.org/calendar/exhibitions/5935",
+   "hook": "Feeling inspired by radical acts of peace? Ono's visionary works invite participation in imagining a kinder world.",
+   "moods": [
+    "deep",
+    "guests",
+    "quiet"
+   ],
+   "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMDAvMDAvMDAwMDAwMDAwMF95b2tvX29uby5qcGciXSxbInAiLCJjb252ZXJ0IiwiLXF1YWxpdHkgOTAgLXJlc2l6ZSAyMDAweDY2N1x1MDAzZSAtZ3Jhdml0eSBDZW50ZXIgLWNyb3AgMjAwMHg2NjcrMCswIl1d/yoko_ono.jpg?sha=d00d00d00d00d00d"
   },
   {
    "museum": "whit",
